@@ -1,4 +1,4 @@
-# Reflexão final sobre a visita e o diagnóstico de acessibilidade (EE Professor Arlindo Pereira)
+### Reflexão final sobre a visita e o diagnóstico de acessibilidade (EE Professor Arlindo Pereira)
 
 A visita realizada à EE Professor Arlindo Pereira ou Polivalente, em Poços de Caldas, possibilitou conhecer algumas das condições de acessibilidade presentes no ambiente escolar, assim como os recursos disponibilizados para apoiar os estudantes. Durante a visita, foram aplicadas as perguntas do instrumento de diagnóstico e registradas as respostas obtidas. Entre os aspectos identificados, destacam-se a presença de rampa na entrada da escola, banheiro acessível para cadeirantes, refeitório acessível e bebedouro acessível. Também foram identificados recursos de apoio, como professores preparados para acompanhar determinados alunos, incluindo estudantes com TDAH, além da existência de atividades esportivas adaptadas, como o pingue-pongue praticado na posição sentada, e uma maca que pode auxiliar em situações relacionadas à mobilidade dos estudantes.
 
