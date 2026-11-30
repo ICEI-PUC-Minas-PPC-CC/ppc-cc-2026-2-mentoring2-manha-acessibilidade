@@ -264,16 +264,13 @@ Os dados obtidos na aplicação piloto serão mantidos separados dos resultados 
 
 ## Escolas Selecionadas para o Diagnóstico
 
-Foram selecionadas seis escolas, sendo três públicas e três privadas, para a realização do diagnóstico das condições de acessibilidade física, digital, pedagógica e comunicacional. A distribuição das visitas entre os integrantes busca organizar a coleta de dados e definir os responsáveis pelo levantamento em cada instituição.
+Foram selecionadas três escolas, sendo duas públicas e uma privada, para a realização do diagnóstico das condições de acessibilidade física, digital, pedagógica e comunicacional. A distribuição das visitas entre os integrantes busca organizar a coleta de dados e definir os responsáveis pelo levantamento em cada instituição.
 
 | Escola | Rede | Integrantes responsáveis |
 | --- | --- | --- |
-| Jesus Maria José (Nós vamos fazer contato) | Privada | Luisa Leal e Júlia Corrêa |
-| Criativa (Nós vamos fazer contato)| Privada | Luisa Leal e Júlia Corrêa |
+| Criativa | Privada | Luisa Leal e Júlia Corrêa |
 | Arlindo Pereira | Pública | Brenda Batagini, Rayane Dourado e Giovanna Zangiacomi |
-| Davi Campista | Pública | Brenda Batagini, Rayane Dourado e Giovanna Zangiacomi |
-| Pelicano | Privada | Daniel Ferreira e Mateus Henrique |
-| Escola Municipal Isaura Vilela Brasileiro — Botelhos (Nós vamos fazer contato) | Pública | Daniel Ferreira e Mateus Henrique |
+| Escola Municipal Isaura Vilela Brasileiro — Botelhos | Pública | Daniel Ferreira e Mateus Henrique |
 
 As visitas serão realizadas mediante autorização das instituições, utilizando o instrumento integrado de diagnóstico. A coleta contemplará a observação dos ambientes, a verificação de recursos e materiais e a conversa com os profissionais responsáveis, respeitando a disponibilidade de cada escola.
 
