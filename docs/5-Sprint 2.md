@@ -366,6 +366,27 @@ As informações deverão permitir reconhecer quais condições foram diretament
 | --- | --- | --- |
 | | | |
 
+## Relatórios de Devolutiva às Instituições
+
+Preparar um documento específico para cada escola, com linguagem clara, respeitosa e construtiva.
+
+Cada relatório deverá apresentar:
+
+- Objetivo e abrangência do diagnóstico.
+- Data e procedimentos da aplicação.
+- Principais resultados das quatro dimensões.
+- Aspectos positivos identificados.
+- Barreiras e dificuldades observadas ou relatadas.
+- Oportunidades de melhoria fundamentadas nas evidências.
+- Limitações do levantamento.
+- Identificação do grupo responsável.
+
+As informações deverão permitir reconhecer quais condições foram diretamente verificadas e quais foram declaradas pelos representantes da instituição.
+
+| Escola | Relatório de devolutiva | Material de apresentação |
+| --- | --- | --- |
+| EE Professor Arlindo Pereira – Centro de Educação Politécnica  | Realizado | Não elaborado |
+
 ## Entrega e Registro da Devolutiva
 
 Registrar a entrega dos resultados e a interação com cada instituição, indicando a forma de apresentação, os participantes e os comentários recebidos.
@@ -373,6 +394,16 @@ Registrar a entrega dos resultados e a interação com cada instituição, indic
 | Escola | Data | Forma de entrega ou apresentação | Participantes e funções | Evidência da entrega | Retorno da instituição |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
+
+Manter a distinção entre relatório preparado, relatório entregue e apresentação realizada. A devolutiva somente será registrada como concluída após sua efetiva realização.
+
+## Entrega e Registro da Devolutiva
+
+Registrar a entrega dos resultados e a interação com cada instituição, indicando a forma de apresentação, os participantes e os comentários recebidos.
+
+| Escola | Data | Forma de entrega ou apresentação | Participantes e funções | Evidência da entrega | Retorno da instituição |
+| --- | --- | --- | --- | --- | --- |
+|EE Professor Arlindo Pereira – Centro de Educação Politécnica |Não realizada |Não realizada |Não se aplica |Não houve entrega |Não obtido |
 
 Manter a distinção entre relatório preparado, relatório entregue e apresentação realizada. A devolutiva somente será registrada como concluída após sua efetiva realização.
 
