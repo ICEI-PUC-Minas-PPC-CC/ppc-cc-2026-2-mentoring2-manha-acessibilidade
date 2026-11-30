@@ -517,3 +517,413 @@ Essas condições fazem com que os resultados devam ser interpretados em conjunt
 - **Novas perspectivas:** em projetos futuros, considerar a escuta de estudantes e familiares, com os devidos cuidados éticos, para compreender como as barreiras identificadas são vividas na rotina escolar.
 
 Os resultados poderão apoiar o planejamento das próprias instituições, sem que isso represente compromisso de execução de melhorias por parte do grupo.
+
+
+
+
+# ♿ Instrumento Integrado de Diagnóstico de Acessibilidade Escolar
+
+**Diagnóstico das condições de acessibilidade física, digital, pedagógica e comunicacional em escolas de Poços de Caldas – MG**
+
+![Status](https://img.shields.io/badge/status-teste%20preliminar-orange)
+![Dimensões](https://img.shields.io/badge/dimensões-4-blue)
+![Itens](https://img.shields.io/badge/itens-78-green)
+![Local](https://img.shields.io/badge/local-Poços%20de%20Caldas%20MG-lightgrey)
+
+</div>
+
+---
+
+## 📖 Sobre o projeto
+
+Este instrumento reúne as dimensões **física**, **digital**, **pedagógica** e **comunicacional** para o diagnóstico das condições de acessibilidade das escolas públicas e privadas participantes de Poços de Caldas. A coleta combina observação dos ambientes, verificação de recursos e materiais e entrevista com a responsável pela instituição.
+
+O objetivo é identificar os recursos existentes, suas condições de utilização e as possíveis barreiras ao acesso e à participação dos estudantes.
+
+> [!IMPORTANT]
+> O levantamento **não constitui certificação de conformidade técnica** nem inclui a execução de intervenções. Esta versão se destina ao **teste preliminar** antes das visitas às escolas.
+
+---
+
+## 📑 Sumário
+
+- [Identificação da aplicação](#-identificação-da-aplicação)
+- [Instruções gerais de preenchimento](#-instruções-gerais-de-preenchimento)
+- [Cuidados na aplicação](#️-cuidados-na-aplicação)
+- [1. Acessibilidade física](#️-1-acessibilidade-física)
+- [2. Acessibilidade digital](#-2-acessibilidade-digital)
+- [3. Acessibilidade pedagógica e comunicacional](#-3-acessibilidade-pedagógica-e-comunicacional)
+- [Registro integrado de evidências](#-registro-integrado-de-evidências)
+- [Autoras](#-autoras)
+
+---
+
+## 🏫 Identificação da aplicação
+
+| Informação | Preenchimento |
+| :--- | :--- |
+| **Escola** | Criativa Idade Sistema Educacional |
+| **Rede** | Privada |
+| **Data** | 25/11/2026 |
+| **Responsáveis pelo levantamento** | Júlia Corrêa Silva e Luisa Leal |
+| **Profissionais consultadas** | Carol Mesquita (Coordenadora) e Teresa Mesquita (Diretora) |
+| **Ambientes e recursos analisados** | Ambiente da escola e aplicativos digitais utilizados por ela |
+| **Ambientes ou recursos não analisados** | Nenhum |
+| **Versão do instrumento** | — |
+
+---
+
+## 📝 Instruções gerais de preenchimento
+
+### Legenda das respostas
+
+| Símbolo | Significado |
+| :---: | :--- |
+| ✅ | **Sim** — a condição descrita foi identificada |
+| ❌ | **Não** — a condição não foi identificada |
+| ➖ | **Não se aplica** — o item não corresponde à situação analisada |
+
+### Origem das informações
+
+| Marcação | Significado |
+| :---: | :--- |
+| **[R]** | Informação **relatada** pela responsável |
+| **[V]** | Condição **verificada** por observação, teste ou consulta a material/documento |
+
+Utilizar ambas as indicações quando houver relato e verificação, descrevendo eventuais divergências.
+
+### Regras
+
+- Quando não houver informações suficientes para responder, deixar as opções sem marcação e justificar nas observações. A impossibilidade de verificar **não** deve ser interpretada como ausência do recurso.
+- As perguntas abertas têm registro descritivo; quando não respondidas, indicar essa situação no campo correspondente.
+- Quando houver diferenças entre ambientes ou recursos, registrar as situações separadamente, mantendo o código do item e identificando o local ou material.
+- Nos itens pedagógicos e comunicacionais com listas de exemplos, marcar **Sim** quando ao menos um for identificado e registrar quais foram encontrados.
+- Quando a condição existir apenas em parte, marcar **Sim** e descrever seu alcance e suas limitações.
+- A ausência de demanda atual, isoladamente, não determina a resposta **Não se aplica**.
+
+### Códigos dos itens
+
+| Faixa | Dimensão |
+| :--- | :--- |
+| `AF01` – `AF42` | Acessibilidade física |
+| `AD01` – `AD16` | Acessibilidade digital |
+| `PC01` – `PC20` | Acessibilidade pedagógica e comunicacional |
+
+> [!NOTE]
+> Os códigos relacionam critérios, respostas e evidências e **não representam pontuação, gravidade ou certificação**.
+
+---
+
+## ⚠️ Cuidados na aplicação
+
+- Apresentar o objetivo do diagnóstico e a forma de registro das informações.
+- A gravação depende de autorização; na ausência dela, utilizar anotações.
+- A responsável pode deixar de responder qualquer pergunta.
+- **Não** solicitar nomes de estudantes, diagnósticos, laudos, relatórios individuais ou conteúdo de planos individualizados. Se forem mencionadas situações específicas, registrar somente as práticas e os recursos, sem dados que identifiquem estudantes, professores ou famílias.
+- Consultar ou fotografar materiais e ambientes somente com autorização, evitando dados pessoais.
+- **Não** realizar testes de resistência em barras e corrimãos nem testes de uso que exponham pessoas a riscos.
+- Medidas e verificações técnicas devem seguir o roteiro e as orientações definidos para a aplicação.
+
+---
+
+## 🏗️ 1. Acessibilidade física
+
+A observação contempla os acessos, percursos, ambientes e equipamentos escolares. A existência de um recurso é registrada juntamente com suas condições de utilização. O checklist não é utilizado como laudo de conformidade.
+
+### Critérios preliminares
+
+<details>
+<summary><b>Ver os 17 critérios</b></summary>
+
+| Aspecto | O que observar e analisar | O que registrar |
+| :--- | :--- | :--- |
+| **Entrada da escola** | Se todas as entradas da edificação são acessíveis, considerando o percurso desde a calçada até o portão ou a porta. Se existe caminho sem depender exclusivamente de escadas e se há obstáculos ou desníveis. | Condições de cada entrada, barreiras, localização e alternativas disponíveis. |
+| **Corredores e percursos** | Se os caminhos estão livres e permitem chegar aos ambientes sem desvios ou bloqueios. | Móveis, objetos e trechos que dificultem a passagem. |
+| **Pisos** | Se os pisos têm superfície regular, firme, estável, antiderrapante e não trepidante para cadeira de rodas. | Características da superfície, irregularidades, localização e fotografia autorizada. |
+| **Portas** | Se móveis ou soleiras dificultam a passagem e se há espaço para aproximar-se e abrir a porta. | Ambiente afetado e dificuldade observada. |
+| **Rampas e escadas** | Se existem alternativas às escadas, se as rampas estão desobstruídas e se os corrimãos apresentam danos aparentes. | Percursos sem alternativa, problemas de conservação e pontos que precisam de avaliação técnica. |
+| **Acesso entre pavimentos** | Se estudantes que não utilizam escadas conseguem chegar aos espaços dos outros andares. | Ambientes inacessíveis e disponibilidade dos equipamentos de acesso. |
+| **Salas e laboratórios** | Se a disposição do mobiliário permite circular, aproximar-se das mesas e participar das atividades. | Obstáculos, espaço disponível e mobiliário que dificulte o uso. |
+| **Biblioteca, recepção e refeitório** | Se é possível aproximar-se de mesas e balcões, circular entre estantes e alcançar os recursos. | Dificuldades de acesso e organização dos espaços. |
+| **Bebedouros** | Se crianças, pessoas de baixa estatura e pessoas em cadeira de rodas conseguem aproximar-se e alcançar a água. | Altura, obstáculos e dificuldades relatadas. |
+| **Banheiros: acesso e disponibilidade** | Se o banheiro pode ser alcançado sem escadas ou obstáculos e se permanece disponível (não trancado nem usado como depósito). Se a porta tem vão livre mínimo de 80 cm. | Barreiras no percurso, medida do vão livre e situações que impeçam o uso. |
+| **Banheiros: espaço interno** | Se há espaço para entrar, fechar a porta e aproximar-se da pia e do vaso. | Objetos, lixeiras ou disposição que reduzam a circulação. |
+| **Banheiros: pia** | Se a altura permite o uso pelos estudantes e se há espaço abaixo para aproximação de cadeira de rodas. Se a torneira pode ser alcançada e utilizada. | Altura da pia, armários ou colunas e dificuldades de aproximação e alcance. |
+| **Banheiros: vaso e apoios** | Se existem barras de apoio próximas ao vaso, se apresentam danos aparentes e se há espaço lateral para transferência. | Presença dos apoios, obstáculos e condições que precisam de avaliação especializada. |
+| **Banheiros: acessórios** | Se papel higiênico, sabonete, meios de secar as mãos e espelho estão ao alcance. | Acessórios ausentes ou em locais de difícil acesso. |
+| **Pátios, quadras e auditório** | Se os estudantes conseguem chegar aos espaços e participar das atividades junto aos colegas. | Desníveis, acessos bloqueados e situações que limitem a participação. |
+| **Sinalização** | Se existe sinalização visual e tátil orientando o usuário e se ambientes e caminhos estão identificados de forma legível. | Recursos existentes, localização, condições e sinalizações ausentes ou difíceis de perceber. |
+| **Iluminação e segurança** | Se há pontos escuros, ofuscamento ou obstáculos difíceis de perceber nos caminhos. | Localização e descrição dos problemas. |
+
+</details>
+
+### Checklist de acessibilidade física
+
+**Forma de obtenção:** observação dos ambientes e recursos, medição quando prevista e esclarecimentos com a responsável.
+
+| Código | Aspecto | Item a verificar | Resposta | Observações |
+| :---: | :--- | :--- | :---: | :--- |
+| `AF01` | Entrada | Todas as entradas da edificação são acessíveis, considerando o percurso desde a calçada até o portão ou a porta de entrada? | ✅ | |
+| `AF02` | Entrada | Existe caminho até a entrada que não dependa exclusivamente de escadas? | ✅ | |
+| `AF03` | Entrada | O caminho até a entrada está livre de obstáculos? | ✅ | |
+| `AF04` | Circulação | Os corredores e percursos entre os ambientes estão livres de obstáculos? | ✅ | |
+| `AF05` | Pisos | Os pisos têm superfície regular, firme, estável, antiderrapante e não trepidante para cadeira de rodas? | ❌ | |
+| `AF06` | Pisos | Os desníveis dos percursos possuem alternativas de passagem? | ✅ | |
+| `AF07` | Portas | Há espaço livre para aproximar-se das portas e abri-las? | ✅ | |
+| `AF08` | Portas | As passagens pelas portas estão livres de móveis ou objetos? | ✅ | |
+| `AF09` | Rampas | Existem rampas ou outras alternativas nos acessos com escadas? | ✅ | |
+| `AF10` | Rampas | As rampas estão desobstruídas e sem danos aparentes? | ✅ | |
+| `AF11` | Escadas e corrimãos | Existem corrimãos nas rampas e escadas observadas? | ✅ | |
+| `AF12` | Escadas e corrimãos | Os corrimãos estão sem danos aparentes ou relatos de instabilidade? | ✅ | |
+| `AF13` | Pavimentos | Existe alternativa às escadas para chegar aos ambientes dos outros pavimentos? | ✅ | |
+| `AF14` | Pavimentos | Os elevadores ou plataformas existentes estão disponíveis e funcionando? | ➖ | Não possui elevadores |
+| `AF15` | Salas | A disposição dos móveis deixa caminhos livres até as mesas e os espaços de atividade? | ✅ | |
+| `AF16` | Mobiliário | Há mesas com espaço inferior livre para aproximação de cadeira de rodas? | ✅ | |
+| `AF17` | Laboratórios | Há espaço para aproximar-se das bancadas e dos equipamentos? | ✅ | |
+| `AF18` | Biblioteca | Os caminhos entre as estantes estão livres para circulação? | ✅ | |
+| `AF19` | Recepção | Há espaço para aproximação ao balcão de atendimento? | ✅ | |
+| `AF20` | Refeitório | Há espaço para circulação e aproximação às mesas? | ✅ | |
+| `AF21` | Bebedouros | Há espaço livre para aproximar-se dos bebedouros? | ✅ | |
+| `AF22` | Bebedouros | A altura e a posição do ponto de água permitem seu alcance por crianças, pessoas de baixa estatura e pessoas em cadeira de rodas? | ✅ | |
+| `AF23` | Banheiros | Existe banheiro com recursos de acessibilidade disponíveis para uso? | ❌ | |
+| `AF24` | Banheiros | A porta tem vão livre mínimo de 80 cm? | ✅ | |
+| `AF25` | Banheiros | É possível chegar a esse banheiro sem depender exclusivamente de escadas? | ✅ | |
+| `AF26` | Banheiros | O banheiro está livre de materiais armazenados e objetos que bloqueiam o uso? | ✅ | |
+| `AF27` | Banheiros | Há espaço livre para entrar, fechar a porta e aproximar-se da pia e do vaso? | ✅ | |
+| `AF28` | Pia | Há espaço abaixo da pia, sem armário ou coluna que impeça a aproximação da cadeira de rodas? | ✅ | |
+| `AF29` | Pia | A altura da pia e a posição da torneira permitem seu alcance e utilização pelos usuários? | ✅ | |
+| `AF30` | Vaso e apoios | Existem barras de apoio próximas ao vaso sanitário? | ❌ | |
+| `AF31` | Vaso e apoios | As barras estão sem danos aparentes ou relatos de instabilidade? | ➖ | Não tem |
+| `AF32` | Vaso e apoios | Há espaço livre ao lado do vaso para transferência da cadeira de rodas? | ❌ | |
+| `AF33` | Acessórios | O papel, o sabonete, o espelho e os meios de secar as mãos estão posicionados ao alcance dos usuários? | ✅ | |
+| `AF34` | Áreas coletivas | Existem percursos sem obstáculos até pátios, quadras e auditório? | ✅ | |
+| `AF35` | Auditório | Existem espaços para cadeira de rodas integrados aos demais assentos? | ✅ | |
+| `AF36` | Auditório | Existe alternativa aos degraus para acesso ao palco? | ✅ | |
+| `AF37` | Sinalização | Os principais ambientes possuem identificação visível e legível? | ✅ | |
+| `AF38` | Sinalização | Existe sinalização visual e tátil orientando adequadamente o usuário? | ❌ | |
+| `AF39` | Sinalização | Os recursos táteis existentes estão conservados e desobstruídos? | ➖ | Não tem |
+| `AF40` | Iluminação | A iluminação dos percursos está funcionando? | ✅ | |
+| `AF41` | Iluminação | Os percursos estão livres de pontos escuros ou ofuscamento que dificultem perceber obstáculos e sinalizações? | ✅ | |
+| `AF42` | Segurança | As passagens de saída estão livres de obstáculos? | ✅ | |
+
+**Resumo:** ✅ 34 · ❌ 5 · ➖ 3
+
+### Roteiro de observação
+
+1. **Entrada e chegada** — observar todas as entradas da edificação, considerando o percurso desde a calçada até o portão ou a porta de entrada. Identificar obstáculos, degraus e alternativas de acesso, registrando separadamente as condições de cada entrada.
+2. **Circulação e mudanças de nível** — observar corredores, pisos, portas, rampas, escadas e acesso entre pavimentos. Verificar se os pisos apresentam superfície regular, firme, estável, antiderrapante e não trepidante para cadeira de rodas. Registrar pontos de sombra ou ofuscamento.
+3. **Salas e laboratórios** — observar os caminhos entre os móveis, a aproximação às mesas e bancadas e a disposição dos equipamentos.
+4. **Recepção, biblioteca e refeitório** — observar aproximação aos balcões, circulação entre estantes e mesas e alcance dos recursos. Registrar alturas ou posições que precisem de avaliação.
+5. **Bebedouros** — observar espaço de aproximação, altura e acesso ao ponto de água.
+6. **Banheiros** — observar acesso, disponibilidade e espaço interno. Medir e registrar o vão livre da porta (mínimo de 80 cm). Registrar altura da pia, espaço inferior, posição da torneira, vaso, barras e acessórios, além de obstáculos à circulação e à transferência.
+7. **Pátios, quadras e auditório** — observar percursos, acessos e condições físicas para participação junto aos colegas.
+8. **Sinalização** — verificar se existe sinalização visual e tátil orientando o usuário, considerando a identificação dos ambientes, os percursos, a conservação e a desobstrução dos recursos existentes.
+9. **Conversa com a responsável** — esclarecer dúvidas sobre uso, manutenção e dificuldades relatadas.
+10. **Conferência dos registros** — relacionar as evidências aos códigos do checklist e identificar ambientes não visitados e pontos que dependem de avaliação técnica.
+
+### Perguntas para gestores e professores
+
+<details>
+<summary><b>Ver as 16 perguntas e respostas</b></summary>
+
+| Pergunta | Resposta |
+| :--- | :--- |
+| Quais dificuldades de acesso ou circulação são relatadas pelos estudantes? | — |
+| Existem ambientes que algum estudante não consegue acessar? Quais e por quê? | — |
+| Em quais situações as barreiras físicas fazem os estudantes dependerem de ajuda para se deslocar? | Deslocamentos para o parque (mesmo com rampas) e para as salas com portas. |
+| Há dificuldades relatadas para utilizar mesas, bancadas, bebedouros ou balcões? | Não. |
+| Há dificuldades relatadas para usar a pia, o vaso ou os acessórios dos banheiros? | Não. |
+| O banheiro com recursos de acessibilidade permanece disponível durante todo o funcionamento da escola? | Sim. |
+| Existem elevadores ou plataformas que ficam indisponíveis? Como isso afeta o acesso aos ambientes? | Não existem. Os acessos são feitos por rampas. |
+| Como é feita a manutenção dos pisos, rampas, corrimãos e equipamentos de acesso? | Com frequência. |
+| Há mobiliário adaptado ou ajustável? Em quais ambientes ele está disponível? | Não há mobiliário adaptável; a adaptação é feita na cadeira de rodas. |
+| Quais adaptações físicas já foram realizadas e quais dificuldades permanecem? | Novas adaptações são feitas quando há demandas de outras PcDs. |
+| A escola possui levantamento ou documento anterior sobre acessibilidade física? | Não. |
+| Quais melhorias físicas a instituição considera prioritárias e por quê? | Largura das portas para cadeirantes. |
+| Como são consideradas as necessidades de mobilidade dos estudantes nos procedimentos de saída em emergência? | As saídas são para todos. |
+| Existe outra dificuldade relacionada aos espaços físicos que deve ser registrada? | Não. |
+| A instituição segue alguma norma, diretriz ou referência específica para orientar a acessibilidade física dos seus espaços? Qual(is)? | Sim. As orientações de engenheiros, arquitetos e bombeiros. |
+| Como a escola verifica se os espaços considerados acessíveis podem ser utilizados com autonomia e segurança? | Sabendo se são acessíveis e seguros para todos. |
+
+</details>
+
+---
+
+## 💻 2. Acessibilidade digital
+
+### Objetivo
+
+Definir critérios para avaliar, de forma preliminar, a acessibilidade dos recursos digitais utilizados pelas escolas públicas e privadas, identificando possíveis barreiras que dificultem o acesso à informação e o uso desses recursos por pessoas com diferentes necessidades.
+
+A avaliação pode contemplar sites institucionais, plataformas educacionais, documentos digitais, apresentações, vídeos e outros materiais utilizados no ambiente escolar. O instrumento tem caráter diagnóstico e não certifica conformidade com normas técnicas.
+
+### Identificação do recurso analisado
+
+| Informação | Preenchimento |
+| :--- | :--- |
+| **Escola** | Criativa Idade Sistema Educacional |
+| **Recursos analisados** | Árvore de Livros e Geekie One |
+| **Endereço eletrônico ou arquivo** | — |
+| **Data da verificação** | 25/11/2026 |
+| **Responsáveis pela análise** | Carol Mesquita e Teresa Mesquita (Coordenadora e Diretora) |
+| **Dispositivo e navegador** | — |
+| **Tecnologia assistiva ou ferramenta** | — |
+
+### Critérios e respostas
+
+> Registrar o recurso e as funcionalidades examinadas, as ferramentas utilizadas e as limitações dos testes. Repetir o registro para cada recurso analisado.
+
+| Código | Critério | Forma de verificação | Resposta |
+| :---: | :--- | :--- | :---: |
+| `AD01` | Navegar pelas principais funcionalidades usando somente o teclado | Teste de navegação por teclado | ✅ |
+| `AD02` | Identificação visual do elemento selecionado durante a navegação por teclado | Observação do indicador de foco | ✅ |
+| `AD03` | Ordem lógica de navegação e acesso aos principais conteúdos e controles | Teste de navegação por teclado | ✅ |
+| `AD04` | Compatibilidade observável com tecnologias assistivas, como leitores de tela | Teste com tecnologia assistiva, quando disponível | ✅ |
+| `AD05` | Textos alternativos ou descrições adequadas para imagens informativas | Inspeção das imagens e descrições | ✅ |
+| `AD06` | Contraste adequado entre textos e planos de fundo | Inspeção visual e ferramenta de contraste, quando disponível | ✅ |
+| `AD07` | Legibilidade dos textos (tamanho, espaçamento e apresentação) | Inspeção visual | ✅ |
+| `AD08` | Ampliar o conteúdo sem perda significativa de informações ou funcionalidades | Teste de ampliação ou zoom | ✅ |
+| `AD09` | Organização lógica por títulos, subtítulos, listas e seções | Inspeção da estrutura do conteúdo | ✅ |
+| `AD10` | Identificação clara da finalidade de links e botões | Inspeção dos links e controles | ✅ |
+| `AD11` | Rótulos e instruções compreensíveis nos formulários | Inspeção e teste dos formulários, quando disponíveis | ✅ |
+| `AD12` | Legendas ou alternativas textuais para vídeos, quando necessárias | Inspeção dos recursos audiovisuais | ✅ |
+| `AD13` | Acessibilidade de documentos digitais (estrutura, seleção de texto e leitura por tecnologia assistiva) | Inspeção de PDFs, documentos e apresentações | ✅ |
+| `AD14` | Alternativas quando uma informação depende de cores, imagens ou sons | Inspeção dos conteúdos e instruções | ✅ |
+| `AD15` | Apresentação e navegação adequadas em diferentes tamanhos de tela | Teste em computador e dispositivo móvel, quando disponíveis | ✅ |
+| `AD16` | Clareza das mensagens de erro, avisos e orientações | Inspeção e teste das funcionalidades, quando disponíveis | ✅ |
+
+**Resumo:** ✅ 16 · ❌ 0 · ➖ 0
+
+---
+
+## 📚 3. Acessibilidade pedagógica e comunicacional
+
+### Objetivo e abrangência
+
+Compreender como a instituição organiza o acesso aos conteúdos, às atividades de aprendizagem e às informações da rotina escolar, considerando suas práticas, recursos e dificuldades.
+
+- **Dimensão pedagógica:** condições de aprendizagem e participação.
+- **Dimensão comunicacional:** acesso às informações e à comunicação na vida escolar.
+
+A coleta é feita por entrevista, complementada pela verificação autorizada de materiais, documentos e ambientes. Não são avaliados individualmente professores ou estudantes, nem a qualidade do currículo ou dos métodos de ensino.
+
+### Sequência da entrevista
+
+1. Realizar as perguntas abertas antes dos itens fechados.
+2. Preencher os itens a partir do relato, esclarecer pontos pendentes e verificar os materiais autorizados.
+3. Encerrar com a oportunidade para informações adicionais e esclarecimento sobre a devolutiva.
+
+⏱️ Tempo estimado: **40 a 50 minutos** de conversa, além da verificação de materiais (a ser avaliado no teste preliminar).
+
+| Forma de obtenção | Significado |
+| :--- | :--- |
+| **Pergunta** | Relato da responsável |
+| **Material** | Verificação de recurso |
+| **Documento** | Consulta a documento institucional |
+| **Observação** | Exame das condições no local |
+
+### Critérios — dimensão pedagógica
+
+| Código | Aspecto | Item a verificar | Obtenção | Resposta | Observações |
+| :---: | :--- | :--- | :--- | :---: | :--- |
+| `PC01` | Identificação das necessidades | A escola possui alguma prática, prevista ou não em documento institucional (como o PPP), para identificar com as famílias e os profissionais os recursos e as adaptações de que os estudantes precisam? | Pergunta / Documento | ✅ | |
+| `PC02` | Apoio especializado | A escola oferece AEE, próprio ou por meio de outra instituição, ou conta com profissionais de apoio para acompanhar os estudantes nas atividades? | Pergunta / Observação | ✅ | |
+| `PC03` | Materiais em formatos acessíveis | A escola dispõe de meios para disponibilizar textos e atividades em formatos acessíveis (texto ampliado, Braille, áudio ou materiais táteis)? | Pergunta / Material | ✅ | |
+| `PC04` | Recursos audiovisuais | Os vídeos e materiais audiovisuais usados nas aulas contam com legenda, janela de Libras, audiodescrição ou outra alternativa? | Pergunta / Material | ➖ | No momento não há alunos com essa necessidade |
+| `PC05` | Tecnologia assistiva | Há recursos de tecnologia assistiva disponíveis (lupas, engrossadores de lápis, teclados ou mouses adaptados, leitores de tela)? | Pergunta / Observação | ✅ | |
+| `PC06` | Apresentação dos conteúdos | A escola orienta ou adota a apresentação dos conteúdos por mais de um meio (oral, escrito, visual ou concreto)? | Pergunta | ✅ | |
+| `PC07` | Atividades e avaliações | A forma de realização das atividades e avaliações pode ser adaptada (resposta oral, tempo adicional, ledor ou escriba, formato ampliado)? | Pergunta | ✅ | |
+| `PC08` | Rotina e previsibilidade | São utilizados recursos para antecipar e organizar a rotina (agenda visual, quadro de rotina, aviso prévio de mudanças)? | Pergunta / Observação | ✅ | Quadro de rotinas |
+| `PC09` | Formação dos professores | Os professores recebem formação ou orientação sobre acessibilidade e inclusão (da escola, da rede ou de parceiros)? | Pergunta | ✅ | |
+| `PC10` | Participação nas atividades | Há adaptações que permitam a participação em atividades fora da sala (educação física, passeios, eventos, laboratórios)? | Pergunta | ✅ | |
+| `PC11` | Acervo acessível | O acervo da biblioteca ou sala de leitura inclui obras em formatos acessíveis (Braille, texto ampliado, áudio, Libras, leitura fácil)? | Material / Pergunta | ✅ | Plataforma digital “Árvore de Livros” |
+
+### Critérios — dimensão comunicacional
+
+| Código | Aspecto | Item a verificar | Obtenção | Resposta | Observações |
+| :---: | :--- | :--- | :--- | :---: | :--- |
+| `PC12` | Canais com as famílias | A escola utiliza mais de um canal para se comunicar com as famílias (agenda, aplicativo de mensagens, telefone, atendimento presencial, site)? | Pergunta | ✅ | Telefone, e-mail, WhatsApp e agenda física |
+| `PC13` | Clareza dos comunicados | Os comunicados escritos usam linguagem clara e direta, com as informações principais (o quê, quando e onde) fáceis de identificar? | Material | ✅ | |
+| `PC14` | Formatos alternativos | Os comunicados importantes podem ser disponibilizados em outros formatos (áudio, texto ampliado, Braille, vídeo em Libras)? | Pergunta / Material | ✅ | |
+| `PC15` | Libras | A escola dispõe de intérprete de Libras ou profissional bilíngue para a comunicação com estudantes e familiares surdos, inclusive em reuniões e eventos? | Pergunta | ❌ | A escola tem uma professora que também é intérprete, mas ela não costuma atuar em reuniões e eventos |
+| `PC16` | Comunicação alternativa | São utilizados recursos de comunicação aumentativa e alternativa (pranchas, cartões com símbolos, aplicativos) com estudantes que não se comunicam oralmente ou têm a fala limitada? | Pergunta / Material | ✅ | |
+| `PC17` | Orientações da rotina | As orientações gerais da rotina (mudanças de horário, troca de sala, atividades extras) são repassadas por mais de um meio (oral, escrito ou visual)? | Pergunta | ✅ | Quando necessário |
+| `PC18` | Quadros de avisos | As informações afixadas (horários, calendário, cardápio, avisos) estão legíveis, atualizadas e em local e altura de fácil acesso? | Observação | ✅ | |
+| `PC19` | Sinais e alarmes | Os sinais sonoros da rotina (entrada, intervalo e saída) e os alarmes de emergência têm um equivalente visual? | Observação / Pergunta | ❌ | |
+| `PC20` | Reuniões e eventos | Em reuniões e eventos há recursos que facilitem a compreensão (microfone, apresentação visual, legenda, envio prévio do material)? | Pergunta | ❌ | |
+
+**Resumo:** ✅ 16 · ❌ 3 · ➖ 1
+
+### Roteiro de perguntas para a responsável pela escola
+
+#### 🔹 Abertura
+
+| Nº | Pergunta | Itens | Resposta |
+| :---: | :--- | :---: | :--- |
+| `A01` | De modo geral, como a escola se organiza para atender estudantes com diferentes necessidades de aprendizagem e de comunicação? | Geral | Primeiro a escola conhece a criança, suas necessidades e como se comporta no ambiente escolar; depois faz contato com a equipe que a acompanha e traça o plano de desenvolvimento individualizado, fazendo as adaptações e disponibilizando os recursos necessários. |
+
+#### 🔹 Acessibilidade pedagógica
+
+| Nº | Pergunta | Itens | Resposta |
+| :---: | :--- | :---: | :--- |
+| `RP01` | Como a escola identifica os recursos ou as adaptações de que os estudantes precisam para acompanhar as aulas? Quem participa desse processo? | PC01 | Dialogando com a equipe de AEE e os professores. |
+| `RP02` | A escola utiliza materiais adaptados (textos ampliados, Braille, áudios, recursos táteis)? Se sim, quem os prepara e como chegam ao estudante a tempo da aula? | PC03 | AEE e professores. |
+| `RP03` | Além da explicação oral e do quadro, de que outras formas os conteúdos são apresentados? A escola orienta os professores sobre isso? | PC04, PC06 | Sim. |
+| `RP04` | Quando um estudante tem dificuldade para realizar uma atividade ou avaliação no formato previsto, o que a escola costuma fazer? | PC07 | A atividade é feita em outro ambiente, sob orientação. |
+| `RP05` | A escola oferece apoio aos estudantes durante as aulas (profissional de apoio, AEE, monitoria)? Como esse apoio se articula com o professor? | PC02 | Sim, com diálogo constante. |
+| `RP06` | Quais recursos estão à disposição dos professores para atender diferentes necessidades? O que a escola considera que falta? | PC05, PC09 | Aperfeiçoamento na formação geral. |
+| `RP07` | Existem atividades das quais alguns estudantes participam menos ou deixam de participar? O que dificulta essa participação? | PC10 | Nenhuma. Todos participam de tudo. |
+| `RP08` | A escola utiliza algum recurso para antecipar a rotina ou avisar mudanças a estudantes que precisam de previsibilidade? | PC08 | Sim. |
+| `RP09` | Quais são hoje as principais dificuldades da escola para tornar os conteúdos e as atividades acessíveis a todos? | Geral | Nenhuma; os recursos tecnológicos são muitos. |
+| `RP10` | Há alguma prática nessa área que a escola considere que funciona bem e gostaria de registrar? | Geral | Os cadernos de roteiro. |
+
+#### 🔹 Acessibilidade comunicacional
+
+| Nº | Pergunta | Itens | Resposta |
+| :---: | :--- | :---: | :--- |
+| `RC01` | Quais canais a escola usa para se comunicar com as famílias? As famílias podem indicar o canal ou formato de que precisam? | PC12, PC14 | Canais oficiais da escola. |
+| `RC02` | Quando um estudante ou familiar tem dificuldade para ler, ouvir ou compreender um comunicado, como a informação chega até ele? E no atendimento presencial? | PC13, PC14 | Comunicação direta com as famílias. |
+| `RC03` | Se houver estudantes ou familiares surdos, ou estudantes que não se comunicam oralmente, como acontece a comunicação? Quais recursos são usados? | PC15, PC16 | Libras. |
+| `RC04` | Como os estudantes ficam sabendo de mudanças de horário, troca de sala, passeios e outras alterações na rotina? | PC17, PC18 | Pelas redes oficiais. |
+| `RC05` | Como os sinais da rotina, alarmes e orientações de emergência chegam a estudantes que não ouvem, não enxergam ou têm dificuldade de compreensão? | PC19 | Com apoio das profissionais de AEE. |
+| `RC06` | Em reuniões de pais, festas e outros eventos, há algum cuidado para que todos possam acompanhar o que é dito ou apresentado? | PC15, PC20 | Sim. |
+| `RC07` | A escola já recebeu relatos de estudantes ou famílias que não conseguiram acessar alguma informação? Como a situação foi tratada? | Geral | Não receberam, mas sabem como resolver. |
+| `RC08` | Quais são as principais dificuldades da escola na comunicação com estudantes e famílias com diferentes necessidades? | Geral | No momento, nenhuma. Há acesso direto e constante. |
+
+#### 🔹 Encerramento
+
+| Nº | Pergunta | Itens | Resposta |
+| :---: | :--- | :---: | :--- |
+| `E01` | Há mais alguma informação sobre a acessibilidade dos conteúdos, das atividades ou da comunicação da escola que deveríamos registrar? | Geral | Não. |
+| `E02` | A escola autoriza a consulta a algum material para complementar as respostas (comunicado sem dados pessoais, material adaptado, parte do acervo)? | PC01, PC03, PC04, PC11, PC13, PC14 | Sim. |
+
+---
+
+## 📸 Registro integrado de evidências
+
+Cada evidência é relacionada ao código do item, à escola e ao ambiente ou recurso analisado. Uma evidência pode fundamentar mais de um item, desde que os códigos sejam indicados. Fotografias, medidas, documentos e relatos devem ser identificados de forma que possam ser localizados posteriormente.
+
+| Código(s) | Ambiente ou recurso | Condição observada ou relatada | Fonte | Evidência |
+| :---: | :--- | :--- | :---: | :---: |
+| `AF05` | Rampas | Superfície antiderrapante | **[V]** | <img src="imagens/evidencia-af05-rampa.jpg" width="220" alt="Rampa com superfície antiderrapante"> |
+| `AF23` | Barras de apoio | Barras de apoio perto do vaso sanitário | **[V]** | <img src="imagens/evidencia-af23-barras.jpg" width="220" alt="Barras de apoio próximas ao vaso sanitário"> |
+
+---
+
+## 📊 Visão geral dos resultados
+
+| Dimensão | Itens | ✅ Sim | ❌ Não | ➖ N/A |
+| :--- | :---: | :---: | :---: | :---: |
+| Física | 42 | 34 | 5 | 3 |
+| Digital | 16 | 16 | 0 | 0 |
+| Pedagógica e comunicacional | 20 | 16 | 3 | 1 |
+| **Total** | **78** | **66** | **8** | **4** |
+
+---
+
+## 👩‍💻 Autoras
+
+| Nome | Função |
+| :--- | :--- |
+| **Júlia Corrêa Silva** | Levantamento e aplicação do instrumento |
+| **Luisa Leal** | Levantamento e aplicação do instrumento |
