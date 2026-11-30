@@ -515,26 +515,26 @@ A observação contempla os acessos, percursos, ambientes e equipamentos escolar
 
 | Código | Local | Evidência e comentário | Foto |
 | --- | --- | --- | --- |
-| AF05, AF09 | Descida da quadra | Percurso inclinado com grades laterais. O concreto aparece úmido e com fissuras; a imagem não permite confirmar a aderência nem a inclinação. | <img src="img/Descidadaquadra.jpeg" width="220" alt="Percurso inclinado com grades azuis e fissuras no concreto úmido."> |
-| AF08, AF09, AF11 | Entrada da escola | Os corrimãos oferecem pontos de apoio no trecho fotografado. O portão aparece aberto, mas a largura livre de passagem e o espaço de manobra não podem ser medidos pela foto. | <img src="img/Entradadaescola.jpeg" width="220" alt="Entrada com rampa, corrimãos e portão amarelo aberto."> |
-| AF04, AF05 | Grelha de drenagem no percurso | A grelha atravessa a passagem e há fissuras no concreto ao redor. A avaliação da travessia depende das dimensões das aberturas e do nivelamento com o piso. | <img src="img/Lugarquepossuiumburacoparacadeirantes.jpeg" width="220" alt="Grelha metálica transversal à passagem, com fissuras no concreto ao redor."> |
-| AF09, AF11 | Outro ângulo da subida da escola | Há corrimãos dos dois lados no trecho visível e uma mudança de direção ao fundo. O enquadramento não mostra a continuidade dos apoios ao longo de toda a rota. | <img src="img/Outroangulodasubidadaesccola.jpeg" width="220" alt="Rampa interna com corrimãos azul e amarelo e mudança de direção ao fundo."> |
-| AF24, AF27, AF30, AF32, AF37 | Porta do banheiro feminino | A placa identifica visualmente a cabine. Não há barras visíveis no trecho enquadrado, e a porta entreaberta não permite confirmar o vão livre nem o espaço lateral de transferência. | <img src="img/Portapequenadobanheiro.jpeg" width="220" alt="Porta entreaberta com placa de banheiro feminino e parte do vaso sanitário visível."> |
-| AF05, AF09, AF10 | Subida de acesso à sala | O percurso fotografado apresenta fissuras e desgaste localizado no concreto. A foto documenta a condição do piso nesse trecho, sem confirmar a inclinação ou a regularidade de toda a rota. | <img src="img/Subidadeacessoasala.jpeg" width="220" alt="Subida de concreto com grades laterais, fissuras e desgaste localizado no piso."> |
+| AF05, AF09 | Descida da quadra | Percurso inclinado com grades laterais. O concreto aparece úmido e com fissuras; é possui muita inclinação que poderia atrapalhar um indivíduo que utiliza cadeira de rodas ou deficiente visual. | <img src="img/Descidadaquadra.jpeg" width="220" alt="Percurso inclinado com grades azuis e fissuras no concreto úmido."> |
+| AF08, AF09, AF11 | Entrada da escola | Os corrimãos oferecem pontos de apoio no trecho fotografado. O portão aparece aberto, com uma largura livre de passagem. | <img src="img/Entradadaescola.jpeg" width="220" alt="Entrada com rampa, corrimãos e portão amarelo aberto."> |
+| AF04, AF05 | Grelha de drenagem no percurso | A grelha atravessa a passagem e há fissuras no concreto ao redor. Possui um buraco no chão, que dificultaria a mobilidade de um cadeirante ou deficiente visual. | <img src="img/Lugarquepossuiumburacoparacadeirantes.jpeg" width="220" alt="Grelha metálica transversal à passagem, com fissuras no concreto ao redor."> |
+| AF09, AF11 | Outro ângulo da subida da escola | Há corrimãos dos dois lados no trecho visível e uma mudança de direção ao fundo. É um espaço muito íngreme que poderia dar problemas de mobilidade. | <img src="img/Outroangulodasubidadaesccola.jpeg" width="220" alt="Rampa interna com corrimãos azul e amarelo e mudança de direção ao fundo."> |
+| AF24, AF27, AF30, AF32, AF37 | Porta do banheiro feminino | A placa identifica visualmente a cabine. Não seria possível entrar com uma cadeira de rodas dentro, devido espaço ser muito fechado. | <img src="img/Portapequenadobanheiro.jpeg" width="220" alt="Porta entreaberta com placa de banheiro feminino e parte do vaso sanitário visível."> |
+| AF05, AF09, AF10 | Subida de acesso à sala | O percurso fotografado apresenta fissuras e desgaste localizado no concreto. A foto documenta a condição do piso nesse trecho, que é muito íngreme. | <img src="img/Subidadeacessoasala.jpeg" width="220" alt="Subida de concreto com grades laterais, fissuras e desgaste localizado no piso."> |
 
 ---
 
 <a id="criativa-digital"></a>
 
-#### 2. Acessibilidade digital
+### 2. Acessibilidade digital
 
-##### Objetivo
+### Objetivo
 
 Definir critérios para avaliar, de forma preliminar, a acessibilidade dos recursos digitais utilizados pelas escolas públicas e privadas, identificando possíveis barreiras que dificultem o acesso à informação e o uso desses recursos por pessoas com diferentes necessidades.
 
 A avaliação pode contemplar sites institucionais, plataformas educacionais, documentos digitais, apresentações, vídeos e outros materiais utilizados no ambiente escolar. O instrumento tem caráter diagnóstico e não certifica conformidade com normas técnicas.
 
-##### Identificação do recurso analisado
+### Identificação do recurso analisado
 
 | Informação | Preenchimento |
 | :--- | :--- |
@@ -544,7 +544,7 @@ A avaliação pode contemplar sites institucionais, plataformas educacionais, do
 | **Responsáveis pela análise** | Carol Mesquita e Teresa Mesquita (Coordenadora e Diretora) |
 
 
-##### Critérios e respostas
+### Critérios e respostas
 
 > Registrar o recurso e as funcionalidades examinadas, as ferramentas utilizadas e as limitações dos testes. Repetir o registro para cada recurso analisado.
 
@@ -573,9 +573,9 @@ A avaliação pode contemplar sites institucionais, plataformas educacionais, do
 
 <a id="criativa-pedagogica-comunicacional"></a>
 
-#### 3. Acessibilidade pedagógica e comunicacional
+### 3. Acessibilidade pedagógica e comunicacional
 
-##### Objetivo e abrangência
+### Objetivo e abrangência
 
 Compreender como a instituição organiza o acesso aos conteúdos, às atividades de aprendizagem e às informações da rotina escolar, considerando suas práticas, recursos e dificuldades.
 
@@ -584,7 +584,7 @@ Compreender como a instituição organiza o acesso aos conteúdos, às atividade
 
 A coleta é feita por entrevista, complementada pela verificação autorizada de materiais, documentos e ambientes. Não são avaliados individualmente professores ou estudantes, nem a qualidade do currículo ou dos métodos de ensino.
 
-##### Sequência da entrevista
+### Sequência da entrevista
 
 1. Realizar as perguntas abertas antes dos itens fechados.
 2. Preencher os itens a partir do relato, esclarecer pontos pendentes e verificar os materiais autorizados.
@@ -599,7 +599,7 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 | **Documento** | Consulta a documento institucional |
 | **Observação** | Exame das condições no local |
 
-##### Critérios — dimensão pedagógica
+### Critérios — dimensão pedagógica
 
 | Código | Aspecto | Item a verificar | Obtenção | Sim | Não | Não se aplica | Observações |
 | :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
@@ -615,7 +615,7 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 | `PC10` | Participação nas atividades | Há adaptações que permitam a participação em atividades fora da sala (educação física, passeios, eventos, laboratórios)? | Pergunta | X |  |  |  |
 | `PC11` | Acervo acessível | O acervo da biblioteca ou sala de leitura inclui obras em formatos acessíveis (Braille, texto ampliado, áudio, Libras, leitura fácil)? | Material / Pergunta | X |  |  | Plataforma digital “Árvore de Livros” |
 
-##### Critérios — dimensão comunicacional
+### Critérios — dimensão comunicacional
 
 | Código | Aspecto | Item a verificar | Obtenção | Sim | Não | Não se aplica | Observações |
 | :---: | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
