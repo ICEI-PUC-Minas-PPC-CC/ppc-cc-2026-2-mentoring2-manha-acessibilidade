@@ -9,7 +9,208 @@ Uma das limitações encontradas durante o diagnóstico foi a impossibilidade de
 A experiência contribuiu para compreender a importância de realizar um diagnóstico de acessibilidade considerando diferentes dimensões do ambiente escolar, incluindo a infraestrutura física, os recursos pedagógicos, o apoio oferecido aos estudantes e a acessibilidade tecnológica. Apesar das limitações encontradas, os registros obtidos permitiram reunir informações sobre as condições de acessibilidade observadas na instituição. Esses dados poderão servir de referência para futuras análises ou iniciativas relacionadas à acessibilidade escolar. Assim, o levantamento representa uma etapa importante para conhecer e registrar a realidade da instituição.
 
 # Etapa 5 — Aplicação e Resultados do Diagnóstico de Acessibilidade Escolar
+# Diagnóstico de Acessibilidade Escolar
 
+## 1. Identificação da escola
+
+| Informação | Preenchimento |
+|---|---|
+| Escola | Escola Estadual Professor Arlindo Pereira - Centro de Educação Politécnica |
+| Rede | Pública |
+| Data e horário | 23/11/2026 às 13h25 |
+| Integrantes responsáveis | Brenda, Giovanna Z e Rayane |
+| Profissional consultada | Professora Suelainy |
+| Ambientes e recursos analisados | Ambiente escolar |
+| Ambientes não analisados | Não houve |
+
+---
+
+## 2. Acessibilidade Física
+
+### 2.1. Checklist de observação
+
+| Código | Aspecto | Resultado | Observações / evidências |
+|---|---|---|---|
+| AF01 | Entrada | Sim | — |
+| AF02 | Entrada | Sim | — |
+| AF03 | Entrada | Sim | — |
+| AF04 | Circulação | Sim | — |
+| AF05 | Pisos | Sim | O piso não é antiderrapante. |
+| AF06 | Pisos | Sim | — |
+| AF07 | Portas | Sim | — |
+| AF08 | Portas | Sim | — |
+| AF09 | Rampas | Sim | Existem rampas para as salas do térreo, mas não há rampas ou elevador para o pavimento superior. |
+| AF10 | Rampas | Sim | — |
+| AF11 | Escadas e corrimãos | Sim | Há corrimãos nas rampas observadas, porém as escadas não possuem corrimãos. |
+| AF12 | Escadas e corrimãos | Sim | — |
+| AF13 | Pavimentos | Sim | Existe alternativa por rampa para acessar alguns pavimentos, porém ela não atende a todos os andares da escola. |
+| AF14 | Pavimentos | Não se aplica | — |
+| AF15 | Salas | Sim | — |
+| AF16 | Mobiliário | Sim | — |
+| AF17 | Laboratórios | Sim | — |
+| AF18 | Biblioteca | Sim | — |
+| AF19 | Recepção | Sim | — |
+| AF20 | Refeitório | Sim | — |
+| AF21 | Bebedouros | Sim | — |
+| AF22 | Bebedouros | Sim | — |
+| AF23 | Banheiros | Sim | — |
+| AF24 | Banheiros | Não verificado | Visualmente, a porta aparenta possuir largura suficiente para permitir a passagem, porém a medida mínima de 80 cm não foi confirmada por medição. |
+| AF25 | Banheiros | Sim | — |
+| AF26 | Banheiros | Não | O banheiro possui estrutura e recursos de acessibilidade, porém está sendo utilizado para armazenar instrumentos, impedindo sua utilização no momento. Segundo a escola, não há alunos que necessitem dele. |
+| AF27 | Banheiros | Sim | — |
+| AF28 | Pia | Sim | — |
+| AF29 | Pia | Sim | — |
+| AF30 | Vaso e apoios | Sim | — |
+| AF31 | Vaso e apoios | Sim | — |
+| AF32 | Vaso e apoios | Sim | — |
+| AF33 | Acessórios | Sim | — |
+| AF34 | Áreas coletivas | Sim | — |
+| AF35 | Auditório | Sim | — |
+| AF36 | Auditório | Não se aplica | Não possui palco. |
+| AF37 | Sinalização | Não | — |
+| AF38 | Sinalização | Não | — |
+| AF39 | Sinalização | Não se aplica | — |
+| AF40 | Iluminação | Sim | — |
+| AF41 | Iluminação | Sim | — |
+| AF42 | Segurança | Sim | — |
+
+### 2.2. Perguntas à responsável pela escola
+
+| Pergunta | Resposta |
+|---|---|
+| Quais dificuldades de acesso ou circulação são relatadas pelos estudantes? | Não foram relatadas dificuldades específicas pelos estudantes. |
+| Existem ambientes que algum estudante não consegue acessar? Quais e por quê? | O acesso à parte superior pode ser dificultado para estudantes com mobilidade reduzida, pois não possui rampas. |
+| Em quais situações as barreiras físicas fazem os estudantes dependerem de ajuda para se deslocar? | Foi informado que há uma pessoa que acompanha estudantes com deficiência física e auxilia em suas necessidades diárias. |
+| Há dificuldades relatadas para utilizar mesas, bancadas, bebedouros ou balcões? | Não foram relatadas dificuldades específicas. |
+| Há dificuldades relatadas para usar a pia, o vaso ou os acessórios dos banheiros? | Não foram relatadas dificuldades específicas. |
+| O banheiro com recursos de acessibilidade permanece disponível durante todo o funcionamento da escola? | A escola possui um banheiro acessível, mas no momento não está em funcionamento, pois não possui alunos que precisam utilizá-lo. |
+| Existem elevadores ou plataformas que ficam indisponíveis? Como isso afeta o acesso aos ambientes? | Não se aplica. |
+| Como é feita a manutenção dos pisos, rampas, corrimãos e equipamentos de acesso? | Não foi informado durante a visita. Na observação presencial, os trechos de piso e rampas do térreo apresentavam boas condições aparentes de circulação. |
+| Há mobiliário adaptado ou ajustável? Em quais ambientes ele está disponível? | Não foram identificados mobiliários adaptados durante a visita. |
+| Quais adaptações físicas já foram realizadas e quais dificuldades permanecem? | Possui rampa de acesso e banheiro acessível. Também foi observada a ausência de sinalização tátil. |
+| A escola possui levantamento ou documento anterior sobre acessibilidade física? | Não foi informado pela profissional consultada durante a visita. |
+| Quais melhorias físicas a instituição considera prioritárias e por quê? | Não foi informado pela profissional consultada durante a visita. |
+| Como são consideradas as necessidades de mobilidade dos estudantes nos procedimentos de saída em emergência? | Não foi informado durante a visita. Não foi realizada verificação específica de rotas de fuga ou planos de emergência. |
+| Existe outra dificuldade relacionada aos espaços físicos que deve ser registrada? | Foi observada a ausência de sinalização tátil em alguns espaços. |
+| A instituição segue alguma norma, diretriz ou referência específica para orientar as condições de acessibilidade física dos seus espaços? Qual(is)? | Não foi informado durante a visita. |
+| Como a escola verifica se os espaços considerados acessíveis podem ser utilizados com autonomia e segurança pelos estudantes que deles necessitam? | Não foi informado um protocolo formal. Foi relatado que há professores específicos acompanhando os estudantes que necessitam de apoio em aula e no intervalo. |
+
+---
+
+## 3. Acessibilidade Digital
+
+### 3.1. Identificação do recurso analisado
+
+| Informação | Preenchimento |
+|---|---|
+| Escola | Escola Estadual Professor Arlindo Pereira - Centro de Educação Politécnica |
+| Recurso ou material analisado | Não foi possível realizar a avaliação, pois havia uma aula em andamento no momento da visita. |
+| Endereço eletrônico ou arquivo | Não se aplica |
+| Data da verificação | 23/11/2026 |
+| Responsáveis pela análise | Brenda, Giovanna Z e Rayane |
+| Dispositivo | Computadores do laboratório |
+| Tecnologia assistiva utilizada | Não informado |
+
+### 3.2. Registro da visita
+
+| Código | Recurso / ambiente | Resultado |
+|---|---|---|
+| AD01 a AD16 | Recursos digitais | Não avaliados. |
+
+**Observação:** Não foi possível entrar no laboratório de informática porque havia uma aula em andamento no momento da visita. Portanto, os critérios de acessibilidade digital não puderam ser verificados.
+
+---
+
+## 4. Acessibilidade Pedagógica e Comunicacional
+
+### 4.1. Checklist de avaliação
+
+| Código | Dimensão | Aspecto | Resultado | Observações / evidências |
+|---|---|---|---|---|
+| PC01 | Pedagógica | Identificação das necessidades | Sim | — |
+| PC02 | Pedagógica | Apoio especializado | Sim | — |
+| PC03 | Pedagógica | Materiais em formatos acessíveis | Não | Segundo a professora, a escola não dispõe atualmente de materiais em Braille, textos ampliados, áudios ou materiais táteis. |
+| PC04 | Pedagógica | Recursos audiovisuais | Não se aplica | — |
+| PC05 | Pedagógica | Tecnologia assistiva | Não verificado | Não foi possível verificar. |
+| PC06 | Pedagógica | Apresentação dos conteúdos | Sim | — |
+| PC07 | Pedagógica | Atividades e avaliações | Sim | — |
+| PC08 | Pedagógica | Rotina e previsibilidade | Sem resposta | — |
+| PC09 | Pedagógica | Formação dos professores | Sim | — |
+| PC10 | Pedagógica | Participação nas atividades | Sim | — |
+| PC11 | Pedagógica | Acervo acessível | Não | Segundo a professora, atualmente não há estudantes que necessitem desses formatos acessíveis. |
+| PC12 | Comunicacional | Canais com as famílias | Sem resposta | — |
+| PC13 | Comunicacional | Clareza dos comunicados | Sem resposta | — |
+| PC14 | Comunicacional | Formatos alternativos | Não | Segundo a professora, atualmente não há estudantes que demandem esses recursos. |
+| PC15 | Comunicacional | Libras | Não se aplica | Não possui alunos que demandem esse recurso. |
+| PC16 | Comunicacional | Comunicação alternativa | Não se aplica | Atualmente não há estudantes que demandem esses recursos. |
+| PC17 | Comunicacional | Orientações da rotina | Não | — |
+| PC18 | Comunicacional | Quadros de avisos | Não | — |
+| PC19 | Comunicacional | Sinais e alarmes | Não | — |
+| PC20 | Comunicacional | Reuniões e eventos | Não | — |
+
+### 4.2. Perguntas sobre acessibilidade pedagógica
+
+| Código | Pergunta | Resposta |
+|---|---|---|
+| A01 | De modo geral, como a escola se organiza para atender estudantes com diferentes necessidades de aprendizagem e de comunicação? | A escola conta com professores de apoio e profissionais que auxiliam os estudantes de acordo com suas necessidades. |
+| RP01 | Como a escola identifica os recursos ou as adaptações de que os estudantes precisam para acompanhar as aulas? Quem participa desse processo? | A escola identifica as necessidades dos estudantes por meio dos professores e profissionais de apoio, que acompanham seu desenvolvimento e suas dificuldades. |
+| RP02 | A escola utiliza materiais adaptados, como textos ampliados, Braille, áudios ou recursos táteis? | Segundo a professora, a escola não possui esses materiais, pois atualmente não há estudantes com deficiência visual matriculados. |
+| RP03 | Além da explicação oral e do quadro, de que outras formas os conteúdos costumam ser apresentados? A escola dá alguma orientação aos professores sobre isso? | Não foi possível obter informações sobre outras formas de apresentação dos conteúdos e orientações oferecidas aos professores durante a visita. |
+| RP04 | Quando um estudante tem dificuldade para realizar uma atividade ou avaliação no formato previsto, o que a escola costuma fazer? | Os professores de apoio auxiliam os estudantes de acordo com suas necessidades e dificuldades. |
+| RP05 | A escola oferece algum apoio aos estudantes durante as aulas, como profissional de apoio, AEE ou monitoria? | A escola conta com professores de apoio treinados para acompanhar estudantes específicos. Também dispõe de acompanhamento para estudantes com deficiência física, auxiliando em atividades da rotina, como troca de roupas e utilização do banheiro. |
+| RP06 | Quais recursos estão à disposição dos professores para atender diferentes necessidades? O que a escola considera que falta? | A professora relatou que a escola conta com profissionais de apoio para atender estudantes com necessidades específicas, incluindo acompanhamento de aluno com TDAH. |
+| RP07 | Existem atividades das quais alguns estudantes participam menos ou deixam de participar? O que dificulta essa participação? | A escola possui uma disciplina de esporte com inclusão, na qual são desenvolvidas atividades adaptadas, como o tênis de mesa realizado na posição sentada, buscando favorecer a participação dos estudantes. |
+| RP08 | A escola utiliza algum recurso para antecipar a rotina ou avisar mudanças a estudantes que precisam de previsibilidade? | Não foi possível obter informações sobre o uso desses recursos durante a visita. |
+| RP09 | Quais são hoje as principais dificuldades da escola para tornar os conteúdos e as atividades acessíveis a todos os estudantes? | Não foram identificadas dificuldades específicas durante a visita. |
+| RP10 | Há alguma prática nessa área que a escola considere que funciona bem e que gostaria de registrar? | A escola conta com professores de apoio e atividades inclusivas, como a prática de tênis de mesa sentado, entre outras atividades esportivas adaptadas. |
+
+### 4.3. Perguntas sobre acessibilidade comunicacional
+
+| Código | Pergunta | Resposta |
+|---|---|---|
+| RC01 | Quais canais a escola usa para se comunicar com as famílias? As famílias podem indicar o canal ou o formato de que precisam? | Não foi possível obter informações sobre os canais de comunicação utilizados pela escola durante a visita. |
+| RC02 | Quando um estudante ou familiar tem dificuldade para ler, ouvir ou compreender um comunicado, como a escola faz para que a informação chegue até ele? | Não foi possível obter informações sobre como a escola adapta a comunicação para estudantes e familiares com dificuldades de compreensão. |
+| RC03 | Se houver estudantes ou familiares surdos, ou estudantes que não se comunicam oralmente, como acontece a comunicação com eles? | A escola não possui atualmente estudantes que demandem esses recursos específicos. |
+| RC04 | Como os estudantes ficam sabendo de mudanças de horário, troca de sala, passeios e outras alterações na rotina? | A escola utiliza uma sirene para avisar sobre a troca de professores, o intervalo e a entrada para as salas de aula. |
+| RC05 | Como os sinais da rotina, os alarmes e as orientações de emergência chegam a estudantes que não ouvem, não enxergam ou têm dificuldade de compreensão? | Segundo a professora, atualmente a escola não possui estudantes com essas necessidades específicas. |
+| RC06 | Em reuniões de pais, festas e outros eventos, há algum cuidado para que todos possam acompanhar o que é dito ou apresentado? | Segundo a professora, atualmente a escola não possui estudantes surdos ou com deficiência visual que necessitem desses recursos. |
+| RC07 | A escola já recebeu relatos de estudantes ou famílias que não conseguiram acessar alguma informação? Como a situação foi tratada? | Não foram relatados casos desse tipo durante a entrevista. |
+| RC08 | Quais são as principais dificuldades da escola na comunicação com estudantes e famílias com diferentes necessidades? | Não foram relatadas dificuldades específicas na comunicação com estudantes e famílias durante a entrevista. |
+
+### 4.4. Encerramento da entrevista
+
+| Código | Pergunta | Resposta |
+|---|---|---|
+| E01 | Há mais alguma informação sobre a acessibilidade dos conteúdos, das atividades ou da comunicação da escola que deveríamos registrar? | A escola conta com professores de apoio e desenvolve atividades esportivas inclusivas, como o tênis de mesa sentado. |
+| E02 | A escola autoriza a consulta a algum material para complementar as respostas, como um comunicado sem dados pessoais, um material adaptado ou parte do acervo da biblioteca? | Não foi realizada consulta a materiais complementares durante a visita. |
+
+---
+
+## 5. Registro Integrado de Evidências
+
+| Código(s) | Ambiente ou recurso | Condição observada ou relatada | Fonte | Evidência / identificação |
+|---|---|---|---|---|
+| AF01 | Entrada principal | Presença de rampa de acesso. | [V] | — |
+| AF04 | Circulação | Corredores livres de obstáculos. | [V] | — |
+| AF09 | Rampas | Presença de rampa de acesso. | [V] | — |
+| AF28 | Pia | Há espaço abaixo da pia e os objetos de higiene são acessíveis. | [V] | — |
+| AF22 | Bebedouros | A altura e a posição do ponto de água são acessíveis. | [V] | — |
+| AD | Laboratório de informática | Não foi possível entrar no laboratório, pois havia aula no momento da visita. | [V] | — |
+
+---
+
+## 6. Principais informações identificadas na visita
+
+- A escola possui rampas de acesso para as salas do térreo.
+- Não há rampas ou elevador que atendam ao pavimento superior.
+- As escadas observadas não possuem corrimãos.
+- O piso foi registrado como não antiderrapante.
+- O banheiro possui estrutura e recursos de acessibilidade, mas estava sendo utilizado para armazenar instrumentos, impedindo seu uso no momento da visita.
+- Foi observada ausência de sinalização tátil em alguns espaços.
+- A escola conta com professores e profissionais de apoio aos estudantes.
+- São desenvolvidas atividades esportivas inclusivas, como o tênis de mesa na posição sentada.
+- Não foi possível avaliar os recursos digitais porque o laboratório de informática estava em aula.
+- Não foi realizada consulta a materiais complementares durante a visita.
 Esta etapa contempla a aplicação do instrumento integrado nas escolas participantes, a organização e a análise dos dados e a elaboração dos relatórios de diagnóstico e devolutiva.
 
 Os resultados serão apresentados por dimensão de acessibilidade, distinguindo as condições observadas diretamente pelo grupo das informações declaradas pelos representantes das instituições. As conclusões ficarão restritas aos ambientes, recursos e situações examinados.
