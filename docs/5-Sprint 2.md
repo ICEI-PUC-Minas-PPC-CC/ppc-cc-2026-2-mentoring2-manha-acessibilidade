@@ -506,12 +506,26 @@ A coleta é realizada por entrevista e pode ser complementada pela verificação
 | E01 | Há mais alguma informação sobre a acessibilidade dos conteúdos, das atividades ou da comunicação da escola que deveríamos registrar? | Não. |
 | E02 | A escola autoriza a consulta a algum material para complementar as respostas (comunicado sem dados pessoais, material adaptado, parte do acervo)? | Sim. |
 
-### Registros dos espaços analisados
+#### Evidências fotográficas da acessibilidade física
 
-| Código do registro | Ambiente ou recurso | Condição registrada | Fonte | Fotografia |
-| --- | --- | --- | :---: | --- |
-| AF05 | Rampa | Superfície antiderrapante. | [V] | <img src="imagens/evidencia-af05-rampa.jpg" width="220" alt="Rampa com superfície antiderrapante"> |
-| AF23 | Banheiro | Registro de barras de apoio próximas ao vaso sanitário. | [V] | <img src="imagens/evidencia-af23-barras.jpg" width="220" alt="Barras de apoio próximas ao vaso sanitário"> |
+**Instituição:** Criativa Idade Sistema Educacional  
+**Data da visita:** 25/11/2026  
+**Responsáveis pelo levantamento:** Luisa Leal e Júlia Corrêa Silva  
+**Fonte:** Registro fotográfico da visita [V].
+
+As fotografias documentam as condições visíveis nos trechos e ambientes registrados. Os códigos relacionam cada imagem aos itens do checklist. A análise considera apenas o que é possível observar no enquadramento da foto.
+
+| Foto | Ambiente | Itens relacionados | Condição registrada | Evidência |
+| --- | --- | --- | --- | --- |
+| 1 | Percurso externo próximo ao parque | AF05, AF09 | Trecho inclinado de concreto, com grades laterais e fissuras visíveis no piso. | <img src="img/criativa/IMG_7576.jpeg" width="220" alt="Percurso inclinado de concreto próximo ao parque, com grades azuis e fissuras no piso."> |
+| 2 | Área de circulação junto à rampa externa | AF04, AF05 | Grelha de drenagem instalada transversalmente ao percurso, com fissuras no concreto ao redor. | <img src="img/criativa/IMG_7575.jpeg" width="220" alt="Grelha metálica de drenagem atravessando o piso de concreto junto à rampa externa."> |
+| 3 | Trecho externo de circulação | AF05, AF09 | Percurso inclinado com proteção lateral. Na imagem, o piso está úmido e apresenta fissuras visíveis. | <img src="img/criativa/IMG_7580.jpeg" width="220" alt="Percurso externo inclinado com piso úmido, fissuras no concreto e grades laterais azuis."> |
+| 4 | Rampa interna junto ao portão | AF08, AF09, AF11 | Trecho inclinado com corrimãos visíveis e um portão aberto ao lado da passagem. | <img src="img/criativa/IMG_7578.jpeg" width="220" alt="Rampa interna com corrimãos azul e amarelo, próxima a um portão amarelo aberto."> |
+| 5 | Rampa interna próxima à identificação da escola | AF09, AF11 | Trecho inclinado com corrimãos dos dois lados e mudança de direção ao fundo. | <img src="img/criativa/IMG_7579.jpeg" width="220" alt="Rampa interna com corrimão azul à esquerda e amarelo à direita, com placa da escola ao fundo."> |
+| 6 | Lavatórios do banheiro fotografado | AF27, AF28 | Os dois lavatórios têm colunas sob as cubas, e há uma lixeira entre eles. A disposição desses elementos reduz o espaço livre inferior no trecho fotografado. | <img src="img/criativa/IMG_7573.jpeg" width="220" alt="Dois lavatórios com colunas sob as cubas e uma lixeira entre eles."> |
+| 7 | Cabine sanitária feminina | AF27, AF30, AF32, AF37 | A porta apresenta identificação visual do banheiro feminino. No trecho visível ao lado do vaso, não aparecem barras de apoio. O enquadramento não permite confirmar o espaço lateral de transferência. | <img src="img/criativa/IMG_7572.jpeg" width="220" alt="Porta com placa de banheiro feminino entreaberta, com parte do vaso sanitário visível."> |
+
+Os registros mostram a presença de rampas e corrimãos nos trechos fotografados, além de características do piso, da drenagem e da disposição dos equipamentos sanitários. A inclinação das rampas, a aderência dos pisos e as dimensões de circulação e transferência não podem ser confirmadas apenas pelas imagens.
 
 ## Escola Municipal Isaura Vilela Brasileiro
 
