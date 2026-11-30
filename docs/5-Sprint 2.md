@@ -846,5 +846,75 @@ As expressões presentes nos relatos e nas reflexões devem ser interpretadas em
 - Aperfeiçoar o instrumento em futuras aplicações a partir das dificuldades de preenchimento identificadas.
 - Ampliar o levantamento para outras instituições e considerar, em projetos futuros, a escuta de estudantes e familiares com os cuidados éticos pertinentes.
 
-Os resultados poderão subsidiar o planejamento das instituições e novas investigações, sem representar compromisso de execução de melhorias pelo grupo.
+## Escola Municipal Isaura Vilela Brasileiro — Diagnóstico e análise dos resultados
 
+### Identificação Resumida da Aplicação
+
+| Informação | Preenchimento |
+| --- | --- |
+| Escola | Escola Municipal Isaura Vilela Brasileiro |
+| Rede publica ou privada | Rede publica |
+| Data e horário da visita | 22/011 14:40 |
+| equipe de verificação | Mateus Henrique Vilas Boas |
+| Responsável por esta seção (Análise por Dimensão e Relatório Final) | Mateus Henrique Vilas Boas |
+| Profissional consultada na escola | Diretora Beatrice |
+| Instrumento base utilizado | Instrumento Integrado de Diagnóstico de Acessibilidade Escolar — Etapa 05 |
+
+**Nota de identificação:** a data foi mantida conforme consta no documento original. Os demais registros do relatório mencionam 22/11; confirmar a data completa antes da entrega final.
+
+### Análise dos Resultados por Dimensão
+
+| Dimensão | Aspectos positivos | Barreiras | Oportunidades de melhoria |
+| --- | --- | --- | --- |
+| Física | Rampas de acesso a todos os pisos do predio e proficionais para cuidar de alguns alunos com deficiencias. | Sem piso tatil, não possui banheiro adaptado, poucos cuidadores, sem material ou pesoal para interagir com surdos/mudos, mesmo modo de ensino para todos. | melhorar os banheiros pedir mais apoio a prefeitura para ter pessoal qualificado e leve revisão no modo de ensino geral. |
+| Digital | Usa redes sociais para divulgar os projetos de todos os alunos alem de passar alguns recados para pais e responsaveis por grupos no Watzap. | A escola não posui sistema digital alem de grupos no Watzap,Intagram, Facebook e ligações por telefone por ser uma escola publica de uma cidade pequena . | Tentar chamar entepret de lingua para traduzir mensagens das redes sociais para pessoas com deficiencia auditiva. |
+| Pedagógica | Pessoas qualificadas para lidar com deficientes e professores compreensivos, sala de informática com computadores funcionais. | Poucos recebem atenção especial recebendo tratamento igual independente de certas deficiencias mentais, não possui pessoal especializado para cuidar de surdo/mudo e não possui nenhum metodo para cuidar e educar pessoas cegas. | Buscar a contratação de proficionais que possam lidar com esses problemas solicitando ajuda da prefeitura local alem de revisar os metodos de ensino para pessoas deficientes. |
+| Comunicacional | Comunicação direta com o aluno por placas sinalizadas e escritas, um quadro de avisos proximo a diretoria. | Não possui piso tatil, não possui escritas em brile, a escola não dispõe de interprete de libras, os avisos são dados quase que excusivamente por textos nas redes sociais . | Instalação do piso tatil, escritas em brile e interprets de libras para pessoas surdas, colocar mais quadros de avisos na escola. |
+
+### Relatório Final do Diagnóstico
+
+| Tópico | Descrição consolidada |
+| --- | --- |
+| Objetivo e escopo | Fazer a analize da Escola Municipal Isaura Vilela Brasileiro(Botelhos -MG), para der-lhe o diagnostico de acessibiledade do projeto de Mentoring para observar:barreiras existentes e possiveis melhoras de forma respeitosa. |
+| Instrumento utilizado e forma de aplicação | Os instrumentos utilizados foram os instrumentos de acessibilidade (etapa 05) durante um pequeno questionario/conversa alem de um "tur" pela instituição respeitando a privacidade dos alunos e proficionais da area, nenhum nome alem da diretora foram coletados, |
+| Principais achados | Rapas de acesso para todos os andares e uma quadra para exportes, já na dimensão digital uma sala de informática com computadores funcionais.Falta de piso tatil, não há banheiros adaptados, sem elevador e todas as rampas de acesso são do lado externo da intitição e nenhuma delas é coberta sendo assim praticamente inutilizaveis em dias de chuvas fortes, não possui o material necessario para cuidar de deficientes auditivos ou TDAH e adiversos outras deficiências fisicas ou mentais |
+| Evidências coletadas | A instituição apresenta Acessibilidade física (AF01 a AF42) com rampas de acesso porem sem a presença de piso tatil, sala de informática Acessibilidade digital (AD01 a AD16) com computadores funcionais mas nenhum deles adaptado, e Acessibilidade pedagógica (PC01 a PC11) posui quadra de exportes salas de aula mas sem porta em dois pavilhoes e sala de informática, com Acessibilidade comunicacional (PC12 a PC20) tendo um unico quadro de avisos no andar superior e redes sociais alem de grupos no Watzap |
+| Sugestões de melhoria compatíveis com o escopo | Colocar uma cobertura nas rampas de acesso pedir a prefeitura local a instalação de pisso tatil e separ salas para alunos que necessitam de atenção especial. |
+
+### Síntese de Evidências Vinculadas à Análise
+
+| Código(s) de referência | Ambiente ou recurso | Condição observada ou relatada | Evidência |
+| --- | --- | --- | --- |
+| AF09 | Rampas | Rampas no lado externo da instituição, sem elevadores e sem piso tatil | Registro de campo da visita (22/11) |
+| AF15–AF20 | Refeitório, sala de informática equadra | Refeitorio com comida saldavel e lugares para se sentar, sala de informática com computadores e quadra em boas condições | Registro de campo da visita (22/11) |
+| AF21–AF22 | Bebedouro | Bebedouros de tamanho fixo com filtro de água para todo tamanho | Registro de campo da visita (22/11) |
+| AF23–AF33 | Banheiro adaptado | Não há banheiros adaptados na instituição sendo apenas banheiros normais | Registro de campo da visita (22/11) |
+| AF37–AF39, PC12–PC20 | Sinalização e comunicação | Sem piso tatil, um único quadro de avisos sem placas em braile e nenhum interprete de libras | Registro de campo da visita (22/11) |
+| AF40–AF41 | Iluminação | Boa iluminação em toda instituição | Registro de campo da visita (22/11) |
+| PC01–PC11, AD01– AD16 | Apoio pedagógico, inclusão e equipamentos | A escola conta com alguns profisionais porem não são muitos sendo nescessario pedir a prefeitura caso seja necessario mais de um proficional, a instituição possui uma tv que pode ser usada em aula mas apenas isto alem dos materiais de educação fisica | Conversa com a diretora Beatrice (22/11) |
+
+### Notas de integração e limites da análise
+
+O texto e as respostas apresentados acima foram preservados conforme o documento produzido pelo integrante. As considerações a seguir complementam sua interpretação e não substituem o registro original.
+
+- **Origem das informações:** o relatório menciona registros de campo e conversa com a diretora. É necessário identificar, em cada achado, o que foi observado diretamente [V], relatado [R] ou obtido pelas duas fontes [R/V].
+- **Acessibilidade digital:** a presença de computadores funcionais, redes sociais e aplicativos de comunicação não comprova o atendimento aos critérios AD01 a AD16. O documento não apresenta resultados de testes específicos de teclado, leitores de tela, contraste ou acessibilidade de materiais.
+- **Rampas externas:** foi registrada a ausência de cobertura. A afirmação sobre sua utilização em chuvas fortes precisa indicar se decorre de relato da instituição ou de observação nessas condições.
+- **Apoio pedagógico:** as afirmações sobre disponibilidade de profissionais, materiais e atendimento devem ser vinculadas às informações institucionais coletadas, sem avaliação individual de estudantes ou profissionais.
+- **Organização das dimensões:** alguns apontamentos da dimensão física também se relacionam ao apoio pedagógico e à comunicação. Na síntese geral, poderão ser relacionados às dimensões correspondentes sem alteração do texto original.
+- **Sugestões de melhoria:** as propostas do registro individual deverão ser discutidas antes de integrar a devolutiva. O diagnóstico não permite concluir que a separação de estudantes em salas seja uma medida adequada; as oportunidades deverão considerar os apoios necessários à participação nas atividades escolares.
+- **Evidências:** as referências a registros de campo deverão ser acompanhadas dos arquivos ou das anotações correspondentes. Fotografias somente deverão ser incluídas quando disponíveis e autorizadas.
+- **Abrangência:** os códigos citados relacionam os achados ao instrumento, mas sua indicação em intervalos não comprova que todos os critérios tenham sido verificados individualmente.
+
+### Situação da devolutiva à instituição
+
+| Entrega | Situação da documentação apresentada |
+| --- | --- |
+| Análise dos resultados por dimensão | Apresentada no documento do integrante. |
+| Relatório do diagnóstico | Apresentado no documento do integrante. |
+| Síntese das evidências | Apresentada, com referências a registros de campo e entrevista. |
+| Instrumento preenchido item a item | Não incluído no PDF apresentado. |
+| Registros fotográficos autorizados | Não incluídos no PDF apresentado. |
+| Relatório específico de devolutiva | Não identificado separadamente no PDF apresentado. |
+| Material de apresentação da devolutiva | Não incluído no PDF apresentado. |
+| Entrega e retorno da instituição | Não documentados no PDF apresentado. |
