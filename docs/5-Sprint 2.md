@@ -871,6 +871,25 @@ O relatório preparado, o relatório entregue e a apresentação realizada const
 Materiais com dados pessoais ou acesso restrito deverão permanecer em local apropriado, sem exposição no repositório público.
 
 ## Reflexão sobre o projeto
+
+### Aprendizados
+
+O trabalho ampliou a compreensão da acessibilidade para além da presença de rampas e banheiros. As quatro dimensões do instrumento permitiram examinar também o acesso aos conteúdos, a participação nas atividades e as formas de comunicação da rotina escolar.
+
+A visita ao Polivalente evidenciou a diferença entre existência e utilização: o banheiro com recursos de acessibilidade estava sendo usado para armazenamento, o que impedia seu uso no momento registrado. Os relatos de profissionais de apoio, atividades esportivas adaptadas e práticas de organização pedagógica também mostraram a importância de examinar recursos que não são identificados apenas pela observação dos espaços.
+
+A comparação dos registros reforçou a necessidade de distinguir o que foi relatado do que foi diretamente verificado. Essa distinção evita apresentar declarações institucionais como resultados de testes e permite reconhecer as limitações da coleta. Também ficou evidente que ausência de demanda atual não basta para concluir que um critério não se aplica.
+
+### Reflexão final sobre a visita e o diagnóstico de acessibilidade (EE Professor Arlindo Pereira)
+
+A visita realizada à EE Professor Arlindo Pereira ou Polivalente, em Poços de Caldas, possibilitou conhecer algumas das condições de acessibilidade presentes no ambiente escolar, assim como os recursos disponibilizados para apoiar os estudantes. Durante a visita, foram aplicadas as perguntas do instrumento de diagnóstico e registradas as respostas obtidas. Entre os aspectos identificados, destacam-se a presença de rampa na entrada da escola, banheiro acessível para cadeirantes, refeitório acessível e bebedouro acessível. Também foram identificados recursos de apoio, como professores preparados para acompanhar determinados alunos, incluindo estudantes com TDAH, além da existência de atividades esportivas adaptadas, como o pingue-pongue praticado na posição sentada, e uma maca que pode auxiliar em situações relacionadas à mobilidade dos estudantes.
+
+Em relação aos materiais acessíveis, foi informado que a escola não possui materiais em Braille, considerando que atualmente não há alunos com deficiência visual na instituição. No laboratório de informática, observou-se que os computadores aparentam possuir recursos de acessibilidade integrados, disponibilizados pelo próprio sistema. Entretanto, não foi possível testar esses recursos durante a visita.
+
+Uma das limitações encontradas durante o diagnóstico foi a impossibilidade de verificar diretamente os materiais didáticos e a acessibilidade digital, pois as aulas estavam acontecendo no momento da visita. Dessa forma, alguns aspectos ficaram restritos às informações obtidas e às observações realizadas, não sendo possível avaliar todas as condições existentes na instituição.
+
+A experiência contribuiu para compreender a importância de realizar um diagnóstico de acessibilidade considerando diferentes dimensões do ambiente escolar, incluindo a infraestrutura física, os recursos pedagógicos, o apoio oferecido aos estudantes e a acessibilidade tecnológica. Apesar das limitações encontradas, os registros obtidos permitiram reunir informações sobre as condições de acessibilidade observadas na instituição. Esses dados poderão servir de referência para futuras análises ou iniciativas relacionadas à acessibilidade escolar. Assim, o levantamento representa uma etapa importante para conhecer e registrar a realidade da instituição.
+
 ### Reflexão final sobre a visita à Criativa Idade Sistema Educacional
 
 A visita à Criativa mostrou que a presença de rampas e corrimãos favorece a circulação, mas que é preciso observar o percurso inteiro para compreender como ele pode ser utilizado. As fotografias registraram trechos com corrimãos dos dois lados, fissuras no concreto e uma grelha de drenagem que atravessa a passagem. A coordenação e a direção também relataram dificuldades no deslocamento até o parque e na passagem por algumas portas. Ao reunir esses registros, percebemos que um recurso pode facilitar o acesso em determinado trecho sem resolver as dificuldades nos demais.
@@ -886,24 +905,6 @@ O levantamento realizado em Botelhos mostrou como as condições do ambiente pod
 A conversa com a direção permitiu identificar a presença de profissionais de apoio e conhecer as limitações relatadas na disponibilidade desses profissionais. O levantamento também registrou placas escritas, quadro de avisos e canais digitais de comunicação com as famílias. Esses recursos oferecem diferentes meios de contato, mas a predominância de mensagens escritas mostra a importância de investigar também os formatos das informações e quem consegue acessá-las.
 
 A sala de informática e os canais digitais foram identificados, mas suas funcionalidades de acessibilidade não foram testadas no levantamento. A visita reforçou que registrar a existência de um recurso é um primeiro passo. Para compreender melhor seu uso na rotina escolar, seria útil verificar os percursos e os sanitários no local, testar os recursos digitais e identificar quais alternativas de comunicação estão disponíveis aos estudantes e às famílias.
-
-### Reflexão final sobre a visita e o diagnóstico de acessibilidade (EE Professor Arlindo Pereira)
-
-A visita realizada à EE Professor Arlindo Pereira ou Polivalente, em Poços de Caldas, possibilitou conhecer algumas das condições de acessibilidade presentes no ambiente escolar, assim como os recursos disponibilizados para apoiar os estudantes. Durante a visita, foram aplicadas as perguntas do instrumento de diagnóstico e registradas as respostas obtidas. Entre os aspectos identificados, destacam-se a presença de rampa na entrada da escola, banheiro acessível para cadeirantes, refeitório acessível e bebedouro acessível. Também foram identificados recursos de apoio, como professores preparados para acompanhar determinados alunos, incluindo estudantes com TDAH, além da existência de atividades esportivas adaptadas, como o pingue-pongue praticado na posição sentada, e uma maca que pode auxiliar em situações relacionadas à mobilidade dos estudantes.
-
-Em relação aos materiais acessíveis, foi informado que a escola não possui materiais em Braille, considerando que atualmente não há alunos com deficiência visual na instituição. No laboratório de informática, observou-se que os computadores aparentam possuir recursos de acessibilidade integrados, disponibilizados pelo próprio sistema. Entretanto, não foi possível testar esses recursos durante a visita.
-
-Uma das limitações encontradas durante o diagnóstico foi a impossibilidade de verificar diretamente os materiais didáticos e a acessibilidade digital, pois as aulas estavam acontecendo no momento da visita. Dessa forma, alguns aspectos ficaram restritos às informações obtidas e às observações realizadas, não sendo possível avaliar todas as condições existentes na instituição.
-
-A experiência contribuiu para compreender a importância de realizar um diagnóstico de acessibilidade considerando diferentes dimensões do ambiente escolar, incluindo a infraestrutura física, os recursos pedagógicos, o apoio oferecido aos estudantes e a acessibilidade tecnológica. Apesar das limitações encontradas, os registros obtidos permitiram reunir informações sobre as condições de acessibilidade observadas na instituição. Esses dados poderão servir de referência para futuras análises ou iniciativas relacionadas à acessibilidade escolar. Assim, o levantamento representa uma etapa importante para conhecer e registrar a realidade da instituição.
-
-### Aprendizados
-
-O trabalho ampliou a compreensão da acessibilidade para além da presença de rampas e banheiros. As quatro dimensões do instrumento permitiram examinar também o acesso aos conteúdos, a participação nas atividades e as formas de comunicação da rotina escolar.
-
-A visita ao Polivalente evidenciou a diferença entre existência e utilização: o banheiro com recursos de acessibilidade estava sendo usado para armazenamento, o que impedia seu uso no momento registrado. Os relatos de profissionais de apoio, atividades esportivas adaptadas e práticas de organização pedagógica também mostraram a importância de examinar recursos que não são identificados apenas pela observação dos espaços.
-
-A comparação dos registros reforçou a necessidade de distinguir o que foi relatado do que foi diretamente verificado. Essa distinção evita apresentar declarações institucionais como resultados de testes e permite reconhecer as limitações da coleta. Também ficou evidente que ausência de demanda atual não basta para concluir que um critério não se aplica.
 
 ### Limitações do diagnóstico
 
@@ -926,9 +927,3 @@ A comparação dos registros reforçou a necessidade de distinguir o que foi rel
 
 Os resultados poderão subsidiar o planejamento das instituições e novas investigações, sem representar compromisso de execução de melhorias pelo grupo.
 
-<details>
-<summary><strong>Consultar a reflexão específica da visita à EE Professor Arlindo Pereira</strong></summary>
-
-
-
-</details>
