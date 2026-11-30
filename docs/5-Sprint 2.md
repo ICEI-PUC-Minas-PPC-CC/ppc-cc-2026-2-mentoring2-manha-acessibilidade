@@ -848,14 +848,3 @@ As expressões presentes nos relatos e nas reflexões devem ser interpretadas em
 
 Os resultados poderão subsidiar o planejamento das instituições e novas investigações, sem representar compromisso de execução de melhorias pelo grupo.
 
-## Conferência das entregas da Etapa 5
-
-| Entrega solicitada | Situação da documentação reunida |
-| --- | --- |
-| Instrumento final utilizado | Documento de referência vinculado; completar a identificação da versão aplicada. |
-| Registros e evidências da aplicação | Instrumentos do Polivalente e da Criativa apresentados; vincular o formulário da Isaura, conferir imagens e incluir os demais registros autorizados disponíveis. |
-| Análise dos resultados por dimensão | Organizada para os dados disponíveis; complementar a Isaura e esclarecer os pontos de conferência. |
-| Relatório final do diagnóstico | Texto consolidado nesta estrutura; conclusão depende das complementações indicadas. |
-| Relatórios de devolutiva | Polivalente informado como elaborado, com documento a vincular; situação das demais escolas a informar. |
-| Material e registro da devolutiva realizada | Entrega do Polivalente registrada como não realizada; demais entregas sem comprovação neste material. |
-| Reflexão sobre aprendizados, limitações e continuidade | Incluída nesta estrutura. |
