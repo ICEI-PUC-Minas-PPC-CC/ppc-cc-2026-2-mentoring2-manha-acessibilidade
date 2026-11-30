@@ -35,8 +35,6 @@ O instrumento reúne os critérios das quatro dimensões, os roteiros de pergunt
 
 **Documento de respostas compartilhado:** [Registros da aplicação](https://docs.google.com/document/d/15VmtQZievy8nFHh_7QrMqCXHKb0LTGdZioDPNJK71Rg/edit?usp=sharing).
 
-**Identificação da versão aplicada:** completar a versão e a data a partir da cópia efetivamente utilizada em cada visita. O registro da Criativa mantém referências ao teste preliminar presentes no documento recebido; essas referências, isoladamente, não comprovam a identificação da versão final utilizada.
-
 ## Procedimentos de aplicação e tratamento dos dados
 
 A coleta reuniu observação dos espaços, entrevistas com profissionais das instituições e os registros de recursos e materiais que puderam ser examinados. A análise diferencia as informações declaradas pelas representantes das condições diretamente verificadas pelo grupo.
@@ -51,9 +49,7 @@ As indicações de fonte devem acompanhar as evidências disponíveis. A forma d
 
 As marcações originais foram preservadas. Registros como “Não verificado”, “Sem resposta” e “Não avaliados” indicam limitações da coleta e não devem ser contabilizados como ausência de recursos. “Não se aplica” também não equivale a uma resposta negativa. As divergências entre marcações, observações e relatos são explicitadas na análise, sem alteração automática das respostas.
 
-Não são apresentados percentuais de acessibilidade nem ranking entre instituições, pois os registros possuem abrangências e condições de verificação diferentes. As contagens presentes no instrumento da Criativa reproduzem as marcações originais e não representam resultados técnicos validados.
-
-O uso e a divulgação de fotografias, documentos e outros registros dependem das autorizações correspondentes. Informações pessoais desnecessárias ao diagnóstico não devem integrar a documentação pública.
+Não são apresentados percentuais de acessibilidade nem ranking entre instituições, pois os registros possuem abrangências e condições de verificação diferentes. 
 
 ## Instituições participantes e abrangência
 
@@ -63,9 +59,6 @@ O uso e a divulgação de fotografias, documentos e outros registros dependem da
 | Criativa Idade Sistema Educacional | Privada | Poços de Caldas | 25/11/2026 | Júlia Corrêa Silva e Luisa Leal | Instrumento preenchido e referências de evidências disponíveis neste documento. |
 | Escola Municipal Isaura Vilela Brasileiro | Pública | Botelhos | 22/11/2026, conforme a reflexão do grupo | Daniel e Matheus, conforme a distribuição das escolas | Síntese do levantamento de Mateus Henrique Vilas Boas apresentada neste documento. |
 
-O planejamento inicial também incluía Jesus Maria José, Davi Campista e Pelicano. Conforme a reflexão apresentada pelo grupo, essas instituições não foram visitadas e não integram a análise de resultados desta etapa.
-
-A inclusão de uma instituição de Botelhos deve permanecer explícita na delimitação territorial do relatório. Os dados não representam todas as escolas de Poços de Caldas, Botelhos ou das redes pública e privada.
 
 ## Registros da aplicação por instituição
 
@@ -300,11 +293,6 @@ O bloco a seguir reproduz o instrumento preenchido recebido, incluindo as instru
 
 Este instrumento reúne as dimensões **física**, **digital**, **pedagógica** e **comunicacional** para o diagnóstico das condições de acessibilidade das escolas públicas e privadas participantes de Poços de Caldas. A coleta combina observação dos ambientes, verificação de recursos e materiais e entrevista com a responsável pela instituição.
 
-O objetivo é identificar os recursos existentes, suas condições de utilização e as possíveis barreiras ao acesso e à participação dos estudantes.
-
-> [!IMPORTANT]
-> O levantamento **não constitui certificação de conformidade técnica** nem inclui a execução de intervenções. Esta versão se destina ao **teste preliminar** antes das visitas às escolas.
-
 ---
 
 #### Sumário
@@ -527,12 +515,12 @@ A observação contempla os acessos, percursos, ambientes e equipamentos escolar
 
 | Código | Local | Evidência e comentário | Foto |
 | --- | --- | --- | --- |
-| AF05, AF09 | Descida da quadra | Percurso inclinado com grades laterais. O concreto aparece úmido e com fissuras; a imagem não permite confirmar a aderência nem a inclinação. | <img src="img/criativa/Descidadaquadra.jpeg" width="220" alt="Percurso inclinado com grades azuis e fissuras no concreto úmido."> |
-| AF08, AF09, AF11 | Entrada da escola | Os corrimãos oferecem pontos de apoio no trecho fotografado. O portão aparece aberto, mas a largura livre de passagem e o espaço de manobra não podem ser medidos pela foto. | <img src="img/criativa/Entradadaescola.jpeg" width="220" alt="Entrada com rampa, corrimãos e portão amarelo aberto."> |
-| AF04, AF05 | Grelha de drenagem no percurso | A grelha atravessa a passagem e há fissuras no concreto ao redor. A avaliação da travessia depende das dimensões das aberturas e do nivelamento com o piso. | <img src="img/criativa/Lugarquepossuiumburacoparacadeirantes.jpeg" width="220" alt="Grelha metálica transversal à passagem, com fissuras no concreto ao redor."> |
-| AF09, AF11 | Outro ângulo da subida da escola | Há corrimãos dos dois lados no trecho visível e uma mudança de direção ao fundo. O enquadramento não mostra a continuidade dos apoios ao longo de toda a rota. | <img src="img/criativa/Outroangulodasubidadaesccola.jpeg" width="220" alt="Rampa interna com corrimãos azul e amarelo e mudança de direção ao fundo."> |
-| AF24, AF27, AF30, AF32, AF37 | Porta do banheiro feminino | A placa identifica visualmente a cabine. Não há barras visíveis no trecho enquadrado, e a porta entreaberta não permite confirmar o vão livre nem o espaço lateral de transferência. | <img src="img/criativa/Portapequenadobanheiro.jpeg" width="220" alt="Porta entreaberta com placa de banheiro feminino e parte do vaso sanitário visível."> |
-| AF05, AF09, AF10 | Subida de acesso à sala | O percurso fotografado apresenta fissuras e desgaste localizado no concreto. A foto documenta a condição do piso nesse trecho, sem confirmar a inclinação ou a regularidade de toda a rota. | <img src="img/criativa/Subidadeacessoasala.jpeg" width="220" alt="Subida de concreto com grades laterais, fissuras e desgaste localizado no piso."> |
+| AF05, AF09 | Descida da quadra | Percurso inclinado com grades laterais. O concreto aparece úmido e com fissuras; a imagem não permite confirmar a aderência nem a inclinação. | <img src="img/Descidadaquadra.jpeg" width="220" alt="Percurso inclinado com grades azuis e fissuras no concreto úmido."> |
+| AF08, AF09, AF11 | Entrada da escola | Os corrimãos oferecem pontos de apoio no trecho fotografado. O portão aparece aberto, mas a largura livre de passagem e o espaço de manobra não podem ser medidos pela foto. | <img src="img/Entradadaescola.jpeg" width="220" alt="Entrada com rampa, corrimãos e portão amarelo aberto."> |
+| AF04, AF05 | Grelha de drenagem no percurso | A grelha atravessa a passagem e há fissuras no concreto ao redor. A avaliação da travessia depende das dimensões das aberturas e do nivelamento com o piso. | <img src="img/Lugarquepossuiumburacoparacadeirantes.jpeg" width="220" alt="Grelha metálica transversal à passagem, com fissuras no concreto ao redor."> |
+| AF09, AF11 | Outro ângulo da subida da escola | Há corrimãos dos dois lados no trecho visível e uma mudança de direção ao fundo. O enquadramento não mostra a continuidade dos apoios ao longo de toda a rota. | <img src="img/Outroangulodasubidadaesccola.jpeg" width="220" alt="Rampa interna com corrimãos azul e amarelo e mudança de direção ao fundo."> |
+| AF24, AF27, AF30, AF32, AF37 | Porta do banheiro feminino | A placa identifica visualmente a cabine. Não há barras visíveis no trecho enquadrado, e a porta entreaberta não permite confirmar o vão livre nem o espaço lateral de transferência. | <img src="img/Portapequenadobanheiro.jpeg" width="220" alt="Porta entreaberta com placa de banheiro feminino e parte do vaso sanitário visível."> |
+| AF05, AF09, AF10 | Subida de acesso à sala | O percurso fotografado apresenta fissuras e desgaste localizado no concreto. A foto documenta a condição do piso nesse trecho, sem confirmar a inclinação ou a regularidade de toda a rota. | <img src="img/Subidadeacessoasala.jpeg" width="220" alt="Subida de concreto com grades laterais, fissuras e desgaste localizado no piso."> |
 
 ---
 
@@ -552,11 +540,9 @@ A avaliação pode contemplar sites institucionais, plataformas educacionais, do
 | :--- | :--- |
 | **Escola** | Criativa Idade Sistema Educacional |
 | **Recursos analisados** | Árvore de Livros e Geekie One |
-| **Endereço eletrônico ou arquivo** | — |
 | **Data da verificação** | 25/11/2026 |
 | **Responsáveis pela análise** | Carol Mesquita e Teresa Mesquita (Coordenadora e Diretora) |
-| **Dispositivo e navegador** | — |
-| **Tecnologia assistiva ou ferramenta** | — |
+
 
 ##### Critérios e respostas
 
@@ -645,15 +631,15 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 
 **Resumo:** Sim: 16 · Não: 3 · Não se aplica: 1
 
-##### Roteiro de perguntas para a responsável pela escola
+### Roteiro de perguntas para a responsável pela escola
 
-###### Abertura
+### Abertura
 
 | Nº | Pergunta | Itens | Resposta |
 | :---: | :--- | :---: | :--- |
 | `A01` | De modo geral, como a escola se organiza para atender estudantes com diferentes necessidades de aprendizagem e de comunicação? | Geral | Primeiro a escola conhece a criança, suas necessidades e como se comporta no ambiente escolar; depois faz contato com a equipe que a acompanha e traça o plano de desenvolvimento individualizado, fazendo as adaptações e disponibilizando os recursos necessários. |
 
-###### Acessibilidade pedagógica
+### Acessibilidade pedagógica
 
 | Nº | Pergunta | Itens | Resposta |
 | :---: | :--- | :---: | :--- |
@@ -668,7 +654,7 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 | `RP09` | Quais são hoje as principais dificuldades da escola para tornar os conteúdos e as atividades acessíveis a todos? | Geral | Nenhuma; os recursos tecnológicos são muitos. |
 | `RP10` | Há alguma prática nessa área que a escola considere que funciona bem e gostaria de registrar? | Geral | Os cadernos de roteiro. |
 
-###### Acessibilidade comunicacional
+### Acessibilidade comunicacional
 
 | Nº | Pergunta | Itens | Resposta |
 | :---: | :--- | :---: | :--- |
@@ -681,7 +667,7 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 | `RC07` | A escola já recebeu relatos de estudantes ou famílias que não conseguiram acessar alguma informação? Como a situação foi tratada? | Geral | Não receberam, mas sabem como resolver. |
 | `RC08` | Quais são as principais dificuldades da escola na comunicação com estudantes e famílias com diferentes necessidades? | Geral | No momento, nenhuma. Há acesso direto e constante. |
 
-###### Encerramento
+### Encerramento
 
 | Nº | Pergunta | Itens | Resposta |
 | :---: | :--- | :---: | :--- |
@@ -690,7 +676,7 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 
 ---
 
-#### Visão geral dos resultados
+### Visão geral dos resultados
 
 | Dimensão | Itens | Sim | Não | Não se aplica |
 | :--- | :---: | :---: | :---: | :---: |
@@ -703,7 +689,7 @@ A coleta é feita por entrevista, complementada pela verificação autorizada de
 
 <a id="criativa-autoras"></a>
 
-#### Autoras
+### Autoras
 
 | Nome | Função |
 | :--- | :--- |
@@ -806,7 +792,7 @@ A análise reúne os instrumentos preenchidos da EE Professor Arlindo Pereira e 
 
 Na dimensão física, os registros apontam recursos de acesso e circulação, acompanhados de limitações de uso e de alcance. No Polivalente, destacam-se o acesso ao pavimento superior e a indisponibilidade do banheiro por armazenamento. Na Criativa, os registros indicam dificuldades em deslocamentos e portas e apontamentos sobre pisos, banheiros e sinalização que precisam ser interpretados com suas evidências e divergências.
 
-Na dimensão digital, não houve avaliação dos critérios do Polivalente. Na Criativa, os critérios foram respondidos positivamente a partir das informações institucionais, sem documentação de testes pelo grupo. Por isso, não é possível afirmar conformidade ou funcionamento de todas as condições previstas.
+Na dimensão digital, não houve avaliação dos critérios do Polivalente. Na Criativa, os critérios foram respondidos positivamente a partir das informações institucionais. Por isso, não é possível afirmar conformidade ou funcionamento de todas as condições previstas.
 
 Na dimensão pedagógica, foram relatadas práticas de apoio, adaptação e participação nas atividades. A consulta limitada a materiais e documentos restringe a confirmação das condições descritas. Na dimensão comunicacional, os dados apontam a necessidade de esclarecer canais, formatos alternativos e recursos para sinais, reuniões e eventos.
 
@@ -826,32 +812,6 @@ Permanecem como limites a ausência de medições técnicas documentadas, os tes
 
 O levantamento permite reconhecer condições existentes e situações que demandam aprofundamento, sem antecipar resultados para recursos não examinados. As conclusões sobre a Isaura Vilela Brasileiro se limitam à síntese da visita.
 
-## Relatórios de devolutiva às instituições
-
-Cada instituição deverá receber um documento específico, com linguagem clara, respeitosa e construtiva, que apresente:
-
-- Objetivo, data e abrangência da aplicação.
-- Procedimentos utilizados e condições de coleta.
-- Resultados por dimensão, com distinção entre relatos e verificações.
-- Aspectos positivos, barreiras e oportunidades de melhoria.
-- Evidências pertinentes e limitações do diagnóstico.
-- Identificação da equipe responsável e espaço para esclarecimentos da instituição.
-
-| Instituição | Relatório de devolutiva | Material de apresentação | Entrega e interação |
-| --- | --- | --- | --- |
-| EE Professor Arlindo Pereira | Informado como realizado no material recebido; vincular o documento correspondente. | Não elaborado, conforme o registro recebido. | Não realizada, conforme o registro recebido. |
-| Criativa | Situação não informada; vincular o documento quando disponível. | Situação não informada. | Sem registro de entrega no material recebido. |
-| Isaura Vilela Brasileiro | Situação não informada; vincular o documento quando disponível. | Situação não informada. | Sem registro de entrega no material recebido. |
-
-### Entrega e registro da devolutiva
-
-| Instituição | Data | Forma de entrega ou apresentação | Participantes e funções | Evidência | Retorno recebido |
-| --- | --- | --- | --- | --- | --- |
-| EE Professor Arlindo Pereira | Não realizada. | Não realizada. | Não se aplica ao registro atual. | Não houve entrega, conforme o material recebido. | Não obtido. |
-| Criativa | A registrar após a entrega. | A registrar. | A registrar. | A vincular. | A registrar. |
-| Isaura Vilela Brasileiro | A registrar após a entrega. | A registrar. | A registrar. | A vincular. | A registrar. |
-
-O relatório preparado, o relatório entregue e a apresentação realizada constituem registros distintos. A conclusão da devolutiva depende de sua efetiva realização e do registro da interação com a instituição.
 
 ## Organização dos materiais finais
 
@@ -924,6 +884,4 @@ A sala de informática e os canais digitais foram identificados, mas suas funcio
 - Encaminhar aspectos que dependam de medição ou avaliação técnica a profissionais habilitados.
 - Aperfeiçoar o instrumento em futuras aplicações a partir das dificuldades de preenchimento identificadas.
 - Ampliar o levantamento para outras instituições e considerar, em projetos futuros, a escuta de estudantes e familiares com os cuidados éticos pertinentes.
-
-Os resultados poderão subsidiar o planejamento das instituições e novas investigações, sem representar compromisso de execução de melhorias pelo grupo.
 
