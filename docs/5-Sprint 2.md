@@ -188,15 +188,14 @@ A experiência contribuiu para compreender a importância de realizar um diagnó
 
 ## 5. Registro Integrado de Evidências
 
-| Código(s) | Ambiente ou recurso | Condição observada ou relatada | Fonte | Evidência / identificação |
-|---|---|---|---|---|
-| AF01 | Entrada principal | Presença de rampa de acesso. | [V] | — |
-| AF04 | Circulação | Corredores livres de obstáculos. | [V] | — |
-| AF09 | Rampas | Presença de rampa de acesso. | [V] | — |
-| AF28 | Pia | Há espaço abaixo da pia e os objetos de higiene são acessíveis. | [V] | — |
-| AF22 | Bebedouros | A altura e a posição do ponto de água são acessíveis. | [V] | — |
-| AD | Laboratório de informática | Não foi possível entrar no laboratório, pois havia aula no momento da visita. | [V] | — |
-
+| Código | Local | Evidência | Foto |
+|---|---|---|---|
+| AF01 | Entrada | Entrada principal da escola. | ![Entrada](img/Entrada_EE_ArlindoPereira.jpg) |
+| AF04 | Corredor | Corredor de circulação. | ![Corredor](img/Corredor_EE_ArlindoPereira.jpg) |
+| AF09 | Rampa | Rampa de acesso. | ![Rampa](img/Rampa_EE_ArlindoPereira.jpg) |
+| AF28 | Pia do banheiro | Pia do banheiro. | ![Pia](img/PiaBanheiro_EE_ArlindoPereira.jpg) |
+| AF22 | Bebedouro | Bebedouro da escola. | ![Bebedouro](img/Bebedouro_EE_ArlindoPereira.jpg) |
+| AD | Laboratório de informática | Ambiente do laboratório. | ![Laboratório](img/laboratorioIformatica_EE_ArlindoPereira.jpg) |
 ---
 
 ## 6. Principais informações identificadas na visita
