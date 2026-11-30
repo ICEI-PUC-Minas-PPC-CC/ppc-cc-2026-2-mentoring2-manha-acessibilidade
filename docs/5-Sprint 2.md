@@ -480,15 +480,40 @@ Materiais que contenham informações pessoais ou acesso restrito deverão ser a
 
 ### Aprendizados
 
-Apresentar os principais aprendizados decorrentes da elaboração do instrumento, das visitas, da análise dos dados e do diálogo com as instituições.
+**Acessibilidade vai além da estrutura física.** No início do projeto, associávamos acessibilidade principalmente a rampas, banheiros adaptados e elevadores. As consultas às professoras Juliana de Nardin e Esther Cervini, o *Manual de Acessibilidade Espacial para Escolas* e a NBR 9050 nos mostraram que ela envolve também a orientação nos espaços, a comunicação, o acesso aos conteúdos e as condições de uso dos recursos. Organizar o instrumento em quatro dimensões (física, digital, pedagógica e comunicacional), com códigos para cada item (AF, AD e PC), foi o que nos permitiu transformar esse conceito amplo em aspectos observáveis e relacionar cada resposta às suas evidências.
+
+**A existência de um recurso não garante que ele possa ser utilizado.** As visitas confirmaram na prática uma orientação recebida das especialistas. Na EE Professor Arlindo Pereira (Polivalente), por exemplo, o banheiro com recursos de acessibilidade estava sendo usado para guardar instrumentos e, por isso, não estava disponível no momento da visita. Entendemos que a acessibilidade depende também da gestão, da manutenção e da rotina da escola, e não apenas da estrutura construída. Também percebemos barreiras menos evidentes, como o uso exclusivo da sirene para sinalizar a rotina, sem equivalente visual.
+
+**As práticas pedagógicas e de apoio são parte importante da acessibilidade.** Em todas as escolas visitadas, os relatos sobre professores e profissionais de apoio, atividades esportivas adaptadas (como o tênis de mesa na posição sentada, no Polivalente) e o planejamento das adaptações junto ao atendimento educacional especializado (na Criativa) mostraram que muitas condições de acesso e participação não aparecem em uma observação apenas física dos ambientes.
+
+**Atender à demanda atual não é o mesmo que estar preparado.** Uma justificativa frequente nas entrevistas foi a de que determinados recursos, como materiais em Braille, Libras ou formatos alternativos, não existem porque "não há alunos que precisem deles no momento". Aprendemos a registrar essa informação sem tratá-la como "Não se aplica", como orientam as instruções do instrumento, já que a acessibilidade também envolve a capacidade de receber novos estudantes e familiares com diferentes necessidades.
+
+**Distinguir o relatado do verificado muda a leitura dos resultados.** A marcação [R] para informações relatadas e [V] para condições verificadas mostrou que boa parte do que sabemos sobre as dimensões pedagógica, comunicacional e digital veio do relato das profissionais consultadas. Isso nos ensinou a apresentar os resultados de forma descritiva, sem classificar as escolas como "acessíveis" ou "não acessíveis", e a deixar claro o que efetivamente pudemos observar.
+
+**Ética e diálogo com as instituições.** Aprendemos a apresentar o objetivo do diagnóstico antes da coleta, a solicitar autorização para os registros fotográficos e a conduzir as entrevistas sem coletar nomes, laudos ou diagnósticos de estudantes. A receptividade das profissionais consultadas foi essencial para a realização do trabalho e reforçou a importância de uma devolutiva respeitosa e construtiva.
 
 ### Limitações do Diagnóstico
 
-Descrever as limitações efetivamente encontradas, como restrições de acesso, indisponibilidade de recursos para teste, tempo de aplicação e dependência de informações declaradas.
+- **Abrangência:** das seis escolas inicialmente selecionadas, o diagnóstico foi aplicado em três: a Escola Municipal Isaura Vilela Brasileiro (Botelhos, 22/11/2026), a EE Professor Arlindo Pereira – Polivalente (Poços de Caldas, 23/11/2026) e a Criativa Idade Sistema Educacional (Poços de Caldas, 25/11/2026). As escolas Jesus Maria José, Davi Campista e Pelicano não foram visitadas. Por isso, a comparação entre instituições públicas e privadas ficou bastante limitada (duas públicas e uma privada, em municípios diferentes), e os resultados não podem ser generalizados para as redes de ensino.
 
-Explicar como essas condições influenciam a interpretação dos resultados.
+- **Visita única e condições da aplicação:** cada escola foi visitada uma única vez, durante o período de aulas. No Polivalente, não foi possível entrar no laboratório de informática por haver aula em andamento; com isso, os critérios de acessibilidade digital (AD01 a AD16) não foram avaliados, e uma sala de aula foi observada apenas pela janela. Os resultados representam, portanto, as condições encontradas naquele momento.
+
+- **Dependência de informações declaradas:** em cada escola, as informações foram fornecidas por uma única profissional ou equipe gestora. As dimensões pedagógica e comunicacional se basearam principalmente em relatos, com pouca consulta a materiais e documentos. Na Criativa, os critérios digitais foram respondidos a partir das informações da direção e da coordenação sobre as plataformas utilizadas, sem registro de teste realizado pelo grupo, e por isso devem ser lidos como informações relatadas.
+
+- **Ausência de medições:** não foram realizadas medições técnicas. O vão livre da porta do banheiro (AF24), por exemplo, foi avaliado apenas visualmente, e aspectos como a altura de pias e bebedouros e a inclinação de rampas não foram medidos. O diagnóstico não permite, portanto, afirmar a conformidade técnica dos espaços com as normas.
+
+- **Diferenças no registro entre as escolas:** os dados foram registrados em formatos diferentes. O Polivalente e a Criativa têm o instrumento preenchido item a item, enquanto a Isaura Vilela tem apenas o formulário-síntese. Também surgiram categorias de resposta não previstas no instrumento, como "Não verificado" e "Sem resposta", e alguns itens apresentam marcação diferente da observação registrada. Por exemplo, no Polivalente o item de pisos (AF05) foi marcado como "Sim" com a observação de que o piso não é antiderrapante; na Criativa, o item AF23 foi marcado como "Não", embora haja evidência fotográfica das barras de apoio no banheiro. Alguns itens também reúnem mais de uma condição, como o AF11, que trata ao mesmo tempo de corrimãos em rampas e em escadas.
+
+- **Escopo da investigação:** estudantes e famílias não foram ouvidos diretamente, e o diagnóstico não avaliou a qualidade do ensino nem dos métodos pedagógicos.
+
+Essas condições fazem com que os resultados devam ser interpretados em conjunto com as observações e evidências de cada item, e não apenas pelas marcações "Sim", "Não" e "Não se aplica". Por esse motivo, optamos por não utilizar percentuais para comparar as escolas e por apresentar os achados como um retrato descritivo das condições observadas e relatadas em cada instituição.
 
 ### Possibilidades de Continuidade
 
-Indicar possibilidades de aprofundamento ou acompanhamento futuro, considerando as necessidades identificadas e os limites do projeto, sem assumir intervenções ainda não acordadas.
+- **Entrega das devolutivas e escuta das escolas:** apresentar os resultados a cada instituição, registrar seus comentários e esclarecer com elas os pontos em que os registros divergem.
+- **Visita complementar:** com autorização da escola e em horário sem aulas, realizar os testes digitais que não foram possíveis, como no laboratório de informática do Polivalente e nas plataformas utilizadas pela Criativa (Árvore de Livros e Geekie One), além das medições previstas no instrumento. Aspectos que dependam de avaliação técnica deverão ser examinados por profissional habilitado.
+- **Aperfeiçoamento do instrumento:** incorporar as opções "Não verificado" e "Sem resposta", reforçar a orientação de que a ausência de demanda atual não justifica "Não se aplica", desdobrar itens que reúnem mais de uma condição e padronizar o formato de registro entre as equipes.
+- **Ampliação do diagnóstico:** aplicar o instrumento nas escolas que não foram visitadas, o que permitiria uma comparação mais consistente entre as instituições participantes.
+- **Novas perspectivas:** em projetos futuros, considerar a escuta de estudantes e familiares, com os devidos cuidados éticos, para compreender como as barreiras identificadas são vividas na rotina escolar.
 
+Os resultados poderão apoiar o planejamento das próprias instituições, sem que isso represente compromisso de execução de melhorias por parte do grupo.
