@@ -190,12 +190,12 @@ A experiência contribuiu para compreender a importância de realizar um diagnó
 
 | Código | Local | Evidência | Foto |
 |---|---|---|---|
-| AF01 | Entrada | Entrada principal da escola. | ![Entrada](img/Entrada_EE_ArlindoPereira.jpg) |
-| AF04 | Corredor | Corredor de circulação. | ![Corredor](img/Corredor_EE_ArlindoPereira.jpg) |
-| AF09 | Rampa | Rampa de acesso. | ![Rampa](img/Rampa_EE_ArlindoPereira.jpg) |
-| AF28 | Pia do banheiro | Pia do banheiro. | ![Pia](img/PiaBanheiro_EE_ArlindoPereira.jpg) |
-| AF22 | Bebedouro | Bebedouro da escola. | ![Bebedouro](img/Bebedouro_EE_ArlindoPereira.jpg) |
-| AD | Laboratório de informática | Ambiente do laboratório. | ![Laboratório](img/laboratorioIformatica_EE_ArlindoPereira.jpg) |
+| AF01 | Entrada | Entrada principal da escola. | ![Entrada](img/Entrada_EE_ArlindoPereira.jpeg) |
+| AF04 | Corredor | Corredor de circulação. | ![Corredor](img/Corredor_EE_ArlindoPereira.jpeg) |
+| AF09 | Rampa | Rampa de acesso. | ![Rampa](img/Rampa_EE_ArlindoPereira.jpeg) |
+| AF28 | Pia do banheiro | Pia do banheiro. | ![Pia](img/PiaBanheiro_EE_ArlindoPereira.jpeg) |
+| AF22 | Bebedouro | Bebedouro da escola. | ![Bebedouro](img/Bebedouro_EE_ArlindoPereira.jpeg) |
+| AD | Laboratório de informática | Ambiente do laboratório. | ![Laboratório](img/laboratorioIformatica_EE_ArlindoPereira.jpeg) |
 ---
 
 ## 6. Principais informações identificadas na visita
